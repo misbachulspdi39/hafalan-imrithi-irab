@@ -1,0 +1,538 @@
+{
+  "chapters": [
+    {
+      "id": 0,
+      "title": "الْمُقَدِّمَةُ (Muqaddimah)",
+      "arabic_title": "الْمُقَدِّمَةُ",
+      "indonesian_title": "Muqaddimah"
+    },
+    {
+      "id": 1,
+      "title": "بَابُ الْكَلَامِ (Bab al-Kalam)",
+      "arabic_title": "بَابُ الْكَلَامِ",
+      "indonesian_title": "Bab al-Kalam"
+    },
+    {
+      "id": 2,
+      "title": "بَابُ الْإِعْرَابِ (Bab al-I'rab)",
+      "arabic_title": "بَابُ الْإِعْرَابِ",
+      "indonesian_title": "Bab al-I'rab"
+    },
+    {
+      "id": 3,
+      "title": "بَابُ عَلَامَاتِ الْإِعْرَابِ (Bab Tanda-Tanda I'rab)",
+      "arabic_title": "بَابُ عَلَامَاتِ الْإِعْرَابِ",
+      "indonesian_title": "Bab Tanda-Tanda I'rab"
+    },
+    {
+      "id": 4,
+      "title": "بَابُ عَلَامَاتِ النَّصْبِ (Bab Tanda-Tanda Nashab)",
+      "arabic_title": "بَابُ عَلَامَاتِ النَّصْبِ",
+      "indonesian_title": "Bab Tanda-Tanda Nashab"
+    }
+  ],
+  "verses": [
+    {
+      "chapter_id": 0,
+      "chapter_title": "الْمُقَدِّمَةُ (Muqaddimah)",
+      "verse_number": 1,
+      "shadr": "الْحَمْدُ لِلَّهِ الَّذِي قَدْ وَفَّقَا",
+      "ajuz": "لِلْعِلْمِ خَيْرَ خَلْقِهِ وَلِلتُّقَى",
+      "translation": "Segala puji bagi Allah yang telah memberikan taufik kepada sebaik-baik makhluk-Nya untuk meraih ilmu dan ketakwaan.",
+      "explanation": "Pengarang memulai kitab dengan memuji Allah dan menjelaskan bahwa ilmu agama serta ketakwaan adalah anugerah terbesar bagi hamba-Nya."
+    },
+    {
+      "chapter_id": 0,
+      "chapter_title": "الْمُقَدِّمَةُ (Muqaddimah)",
+      "verse_number": 2,
+      "shadr": "حَتَّى نَحَتْ قُلُوبُهُمْ لِنَحْوِهِ",
+      "ajuz": "فَمِنْ عَظِيمِ شَأْنِهِ لَمْ تَحْوِهِ",
+      "translation": "Sehingga hati mereka menuju (mengagungkan) keagungan-Nya, namun karena kebesaran sifat-Nya, hati mereka tidak mampu meliputi hakikat-Nya.",
+      "explanation": "Terdapat keindahan bahasa (tauriyah) pada kata 'nahwihi' yang bermakna menuju keagungan Allah sekaligus isyarat kepada ilmu Nahwu."
+    },
+    {
+      "chapter_id": 0,
+      "chapter_title": "الْمُقَدِّمَةُ (Muqaddimah)",
+      "verse_number": 3,
+      "shadr": "فَأُشْرِبَتْ مَعْنَى ضَمِيرِ الشَّانِ",
+      "ajuz": "فَأُعْرِبَتْ فِي الْحَانِ بِالْأَلْحَانِ",
+      "translation": "Maka hati mereka diresapi makna keagungan Allah (dhamir sya'n), lalu terungkaplah rasa cinta itu dengan lantunan dzikir yang merdu.",
+      "explanation": "Pengarang kembali menyelipkan istilah nahwu seperti 'dhamir sya'n' dan 'u'ribat' sebagai bentuk keindahan sastra pembuka."
+    },
+    {
+      "chapter_id": 0,
+      "chapter_title": "الْمُقَدِّمَةُ (Muqaddimah)",
+      "verse_number": 4,
+      "shadr": "ثُمَّ الصَّلَاةُ وَالسَّلَامُ لَائِقُ",
+      "ajuz": "عَلَى النَّبِيِّ أَفْصَحِ الْخَلَائِقِ",
+      "translation": "Kemudian shalawat serta salam yang layak semoga tercurah kepada Nabi (Muhammad), makhluk yang paling fasih tutur katanya.",
+      "explanation": "Rasulullah SAW adalah teladan utama dalam kefasihan berbahasa Arab."
+    },
+    {
+      "chapter_id": 0,
+      "chapter_title": "الْمُقَدِّمَةُ (Muqaddimah)",
+      "verse_number": 5,
+      "shadr": "مُحَمَّدٍ وَالْآلِ وَالْأَصْحَابِ",
+      "ajuz": "مَنْ أَتْقَنُوا الْقُرْآنَ بِالْإِعْرَابِ",
+      "translation": "Yaitu Nabi Muhammad, beserta keluarga dan para sahabatnya yang telah menguasai Al-Qur'an dengan pemahaman i'rab yang mendalam.",
+      "explanation": "Para sahabat memahami kandungan Al-Qur'an dengan baik salah satunya karena penguasaan kaidah bahasa Arab dan i'rab."
+    },
+    {
+      "chapter_id": 0,
+      "chapter_title": "الْمُقَدِّمَةُ (Muqaddimah)",
+      "verse_number": 6,
+      "shadr": "وَبَعْدُ فَاعْلَمْ أَنَّهُ لَمَّا اقْتَصَرْ",
+      "ajuz": "جُلُّ الْوَرَى عَلَى الْكَلَامِ مُخْتَصَرْ",
+      "translation": "Dan setelah itu, ketahuilah bahwa tatkala kebanyakan manusia lebih menyukai penjelasan yang ringkas dalam mempelajari ilmu kalam (bahasa),",
+      "explanation": "Alasan pengarang menyusun nazhom ini adalah agar pelajar mudah menghafal kaidah nahwu secara ringkas dan sistematis."
+    },
+    {
+      "chapter_id": 0,
+      "chapter_title": "الْمُقَدِّمَةُ (Muqaddimah)",
+      "verse_number": 7,
+      "shadr": "وَكَانَ مَطْلُوبًا أَشَدَّ الطَّلَبِ",
+      "ajuz": "مِنَ الْوَرَى حِفْظُ اللِّسَانِ الْعَرَبِي",
+      "translation": "Dan sangat dituntut sekali bagi manusia untuk menjaga lisan bahasa Arab (agar tidak keliru dalam berucap dan membaca),",
+      "explanation": "Mempelajari nahwu bertujuan menjaga lisan dari kesalahan (lahn) saat membaca Al-Qur'an maupun Hadis."
+    },
+    {
+      "chapter_id": 0,
+      "chapter_title": "الْمُقَدِّمَةُ (Muqaddimah)",
+      "verse_number": 8,
+      "shadr": "كَيْ يَفْهَمُوا مَعَانِيَ الْقُرْآنِ",
+      "ajuz": "وَالسُّنَّةِ الدَّقِيقَةِ الْمَعَانِي",
+      "translation": "Supaya mereka dapat memahami makna-makna Al-Qur'an dan Sunnah Nabi yang memiliki kandungan makna yang sangat dalam.",
+      "explanation": "Ilmu nahwu adalah kunci utama untuk membuka pemahaman terhadap teks-teks syariat Islam."
+    },
+    {
+      "chapter_id": 0,
+      "chapter_title": "الْمُقَدِّمَةُ (Muqaddimah)",
+      "verse_number": 9,
+      "shadr": "وَالنَّحْوُ أَوْلَى أَوَّلًا أَنْ يُعْلَمَا",
+      "ajuz": "إِذِ الْكَلَامُ دُونَهُ لَنْ يُفْهَمَا",
+      "translation": "Dan ilmu Nahwu adalah ilmu yang paling utama untuk dipelajari pertama kali, karena ucapan/teks Arab tanpa ilmu nahwu tidak akan bisa dipahami.",
+      "explanation": "Perubahan harakat akhir dalam bahasa Arab mengubah kedudukan dan arti kalimat, sehingga nahwu wajib didahulukan."
+    },
+    {
+      "chapter_id": 0,
+      "chapter_title": "الْمُقَدِّمَةُ (Muqaddimah)",
+      "verse_number": 10,
+      "shadr": "وَكَانَ خَيْرُ كُتُبِهِ الصَّغِيرَهْ",
+      "ajuz": "كُرَّاسَةً لَطِيفَةً شَهِيرَهْ",
+      "translation": "Dan sebaik-baik kitab kecil dalam ilmu nahwu adalah sebuah kitab ringkas yang sangat terkenal (yaitu kitab Al-Ajurrumiyyah).",
+      "explanation": "Nazhom Al-Imrithi ini merupakan gubahan syair dari matan kitab Al-Ajurrumiyyah karya Ibnu Ajurrum."
+    },
+    {
+      "chapter_id": 1,
+      "chapter_title": "بَابُ الْكَلَامِ (Bab al-Kalam)",
+      "verse_number": 11,
+      "shadr": "كَلَامُهُمْ لَفْظٌ مُفِيدٌ مُسْنَدُ",
+      "ajuz": "وَالْكِلْمَةُ اللَّفْظُ الْمُفِيدُ الْمُفْرَدُ",
+      "translation": "Kalam menurut ahli nahwu adalah lafaz yang berfaedah (memberi pemahaman) lagi disandarkan. Sedangkan kilmah adalah lafaz yang berfaedah lagi tunggal (satu kata).",
+      "explanation": "Syarat suatu ucapan disebut Kalam ada empat: berupa Lafaz (ucapan berhuruf), Murakkab (tersusun), Mufid (dapat dipahami pendengar), dan Wadha' (disengaja berbahasa Arab)."
+    },
+    {
+      "chapter_id": 1,
+      "chapter_title": "بَابُ الْكَلَامِ (Bab al-Kalam)",
+      "verse_number": 12,
+      "shadr": "لِاسْمٍ وَفِعْلٍ ثُمَّ حَرْفٍ تَنْقَسِمْ",
+      "ajuz": "وَهَذِهِ ثَلَاثُهَا هِيَ الْكَلِمْ",
+      "translation": "Kilmah (kata) terbagi menjadi Isim (kata benda), Fi'il (kata kerja), kemudian Huruf. Dan ketiga bagian inilah yang dinamakan Kalim.",
+      "explanation": "Setiap kata dalam bahasa Arab pasti masuk ke dalam salah satu dari tiga kategori: Isim, Fi'il, atau Huruf."
+    },
+    {
+      "chapter_id": 1,
+      "chapter_title": "بَابُ الْكَلَامِ (Bab al-Kalam)",
+      "verse_number": 13,
+      "shadr": "وَالْقَوْلُ لَفْظٌ قَدْ أَفَادَ مُطْلَقَا",
+      "ajuz": "كَقُمْ وَقَدْ وَإِنَّ زَيْدًا ارْتَقَى",
+      "translation": "Sedangkan Qaul adalah lafaz yang memberi faedah secara mutlak (baik sempurna maupun belum), seperti contoh 'Qum', 'Qad', dan 'Inna Zaidan Irtaqa'.",
+      "explanation": "Istilah 'Qaul' cakupannya lebih umum daripada Kalam karena mencakup satu kata maupun susunan kata yang belum sempurna maknanya."
+    },
+    {
+      "chapter_id": 1,
+      "chapter_title": "بَابُ الْكَلَامِ (Bab al-Kalam)",
+      "verse_number": 14,
+      "shadr": "فَالِاسْمُ بِالتَّنْوِينِ وَالْخَفْضِ عُرِفْ",
+      "ajuz": "وَحَرْفِ خَفْضٍ وَبِلَامٍ وَأَلِفْ",
+      "translation": "Maka Isim itu dapat dikenali dengan adanya tanwin, i'rab khafadh (jar), huruf khafadh (huruf jar), serta huruf lam dan alif (Alif-Lam / ال).",
+      "explanation": "Empat tanda utama Isim: (1) Tanwin (contoh: زَيْدٌ), (2) Berharakat kasrah/khafadh, (3) Didahului huruf jar (مِنْ, إِلَى, dll), dan (4) Diawali ال (contoh: الْحَمْدُ)."
+    },
+    {
+      "chapter_id": 1,
+      "chapter_title": "بَابُ الْكَلَامِ (Bab al-Kalam)",
+      "verse_number": 15,
+      "shadr": "وَالْفِعْلُ مَعْرُوفٌ بِقَدْ وَالسِّينِ",
+      "ajuz": "وَتَاءِ تَأْنِيثٍ مَعَ التَّسْكِينِ",
+      "translation": "Dan Fi'il itu dikenali dengan adanya huruf 'Qad', huruf 'Sin', dan 'Ta Ta'nits' yang disukunkan.",
+      "explanation": "Tanda-tanda kata kerja (Fi'il) antara lain bisa dimasuki قَدْ (sungguh/terkadang), سَـ (akan), dan diakhiri تْ sukun untuk perempuan (contoh: قَامَتْ)."
+    },
+    {
+      "chapter_id": 1,
+      "chapter_title": "بَابُ الْكَلَامِ (Bab al-Kalam)",
+      "verse_number": 16,
+      "shadr": "وَتَا فَعَلْتَ مُطْلَقًا كَجِئْتَ لِي",
+      "ajuz": "وَالنُّونِ وَالْيَا فِي افْعَلَنَّ وَافْعَلِي",
+      "translation": "Serta huruf Ta pada lafaz 'Fa'alta' secara mutlak seperti 'Ji'ta li', dan huruf Nun serta Ya pada contoh 'If'alanna' dan 'If'ali'.",
+      "explanation": "Tanda lanjutan Fi'il: Ta Fa'il berharakat (تَ, تِ, تُ), Nun Taukid (نَّ / نْ), dan Ya Mukhathabah (ي) pada Fi'il Amar."
+    },
+    {
+      "chapter_id": 1,
+      "chapter_title": "بَابُ الْكَلَامِ (Bab al-Kalam)",
+      "verse_number": 17,
+      "shadr": "وَالْحَرْفُ لَمْ يَصْلُحْ لَهُ عَلَامَهْ",
+      "ajuz": "إِلَّا انْتِفَا قَبُولِهِ الْعَلَامَهْ",
+      "translation": "Adapun Huruf adalah kata yang tidak layak baginya suatu tanda, melainkan tandanya adalah ketiadaan menerima tanda-tanda (Isim dan Fi'il).",
+      "explanation": "Jika suatu kata tidak bisa menerima tanda Isim (seperti ال atau tanwin) dan tidak bisa menerima tanda Fi'il (seperti قَدْ atau سَـ), maka kata itu dipastikan adalah Huruf."
+    },
+    {
+      "chapter_id": 2,
+      "chapter_title": "بَابُ الْإِعْرَابِ (Bab al-I'rab)",
+      "verse_number": 18,
+      "shadr": "الْإِعْرَابُ تَغْيِيرُ أَوَاخِرِ الْكَلِمِ",
+      "ajuz": "تَقْدِيرًا أَوْ لَفْظًا لِعَامِلٍ عُلِمِ",
+      "translation": "I'rab adalah perubahan keadaan akhir setiap kata, baik secara perkiraan (taqdiri) maupun secara jelas lafaznya (lafzhi), disebabkan oleh amil yang diketahui.",
+      "explanation": "Contoh perubahan lafzhi: جَاءَ زَيْدٌ (dhammah), رَأَيْتُ زَيْدًا (fathah), مَرَرْتُ بِزَيْدٍ (kasrah). Contoh taqdiri: جَاءَ الْفَتَى (perubahannya dikira-kirakan pada alif)."
+    },
+    {
+      "chapter_id": 2,
+      "chapter_title": "بَابُ الْإِعْرَابِ (Bab al-I'rab)",
+      "verse_number": 19,
+      "shadr": "أَقْسَامُهُ أَرْبَعَةٌ فَلْتُعْتَبَرْ",
+      "ajuz": "رَفْعٌ وَنَصْبٌ وَكَذَا جَزْمٌ وَجَرْ",
+      "translation": "Pembagian I'rab ada empat macam yang wajib diperhatikan, yaitu: Rafa', Nashab, demikian juga Jazm, dan Jar (Khafadh).",
+      "explanation": "Keempat hukum i'rab ini terbagi untuk Isim dan Fi'il (tidak berlaku untuk Huruf karena semua huruf hukumnya mabni/tetap)."
+    },
+    {
+      "chapter_id": 2,
+      "chapter_title": "بَابُ الْإِعْرَابِ (Bab al-I'rab)",
+      "verse_number": 20,
+      "shadr": "وَالْكُلُّ غَيْرَ الْجَزْمِ فِي الْأَسْمَا يَقَعْ",
+      "ajuz": "وَكُلُّهَا فِي الْفِعْلِ وَالْخَفْضُ امْتَنَعْ",
+      "translation": "Semuanya selain Jazm (yaitu Rafa', Nashab, dan Jar) terjadi pada Isim. Dan semuanya (Rafa', Nashab, dan Jazm) terjadi pada Fi'il, sedangkan Khafadh (Jar) terlarang masuk pada Fi'il.",
+      "explanation": "Ringkasan pembagian: Rafa' & Nashab milik bersama (Isim & Fi'il). Jar khusus untuk Isim. Jazm khusus untuk Fi'il."
+    },
+    {
+      "chapter_id": 2,
+      "chapter_title": "بَابُ الْإِعْرَابِ (Bab al-I'rab)",
+      "verse_number": 21,
+      "shadr": "وَسَائِرُ الْأَسْمَاءِ حَيْثُ لَا شَبَهْ",
+      "ajuz": "قَرَّبَهَا مِنَ الْحُرُوفِ مُعْرَبَهْ",
+      "translation": "Dan seluruh Isim itu hukum asalnya adalah Mu'rab (berubah akhirnya), selama tidak ada keserupaan yang mendekatkannya dengan Huruf.",
+      "explanation": "Isim yang menyerupai huruf (seperti Isim Dhamir, Isim Isyarah, dan Isim Maushul) hukumnya menjadi Mabni (akhir katanya tetap)."
+    },
+    {
+      "chapter_id": 2,
+      "chapter_title": "بَابُ الْإِعْرَابِ (Bab al-I'rab)",
+      "verse_number": 22,
+      "shadr": "وَغَيْرُ ذِي الْأَسْمَاءِ مَبْنِيٌّ خَلَا",
+      "ajuz": "مُضَارِعٍ مِنْ كُلِّ نُونٍ قَدْ خَلَا",
+      "translation": "Dan selain Isim tersebut (yaitu seluruh Huruf dan seluruh Fi'il) hukum asalnya adalah Mabni, kecuali Fi'il Mudhari' yang sunyi dari setiap Nun (Nun Taukid dan Nun Niswah).",
+      "explanation": "Fi'il Madhi dan Fi'il Amar selalu Mabni. Fi'il Mudhari' hukumnya Mu'rab, kecuali jika bersambung dengan Nun Taukid atau Nun Niswah."
+    },
+    {
+      "chapter_id": 3,
+      "chapter_title": "بَابُ عَلَامَاتِ الْإِعْرَابِ (Bab Tanda-Tanda I'rab)",
+      "verse_number": 23,
+      "shadr": "لِلرَّفْعِ مِنْهَا ضَمَّةٌ وَاوٌ أَلِفْ",
+      "ajuz": "كَذَاكَ نُونٌ ثَابِتٌ لَا يَنْحَذِفْ",
+      "translation": "Untuk i'rab Rafa' tandanya ada empat: Dhammah, Wawu, Alif, dan demikian juga Nun yang tetap (tidak dibuang).",
+      "explanation": "Dhammah adalah tanda asli Rafa', sedangkan Wawu, Alif, dan Nun adalah tanda pengganti (niyabah) pada kondisi kata tertentu."
+    },
+    {
+      "chapter_id": 3,
+      "chapter_title": "بَابُ عَلَامَاتِ الْإِعْرَابِ (Bab Tanda-Tanda I'rab)",
+      "verse_number": 24,
+      "shadr": "فَالضَّمُّ فِي اسْمٍ مُفْرَدٍ كَأَحْمَدُ",
+      "ajuz": "وَجَمْعِ تَكْسِيرٍ كَجَاءَ الْأَعْبُدُ",
+      "translation": "Maka tanda Dhammah berada pada Isim Mufrad seperti 'Ahmad', dan Jamak Taksir seperti 'Ja'al-A'budu' (para budak telah datang).",
+      "explanation": "Isim Mufrad (kata tunggal) dan Jamak Taksir (jamak tidak beraturan) dirafa'kan dengan harakat Dhammah di akhirnya."
+    },
+    {
+      "chapter_id": 3,
+      "chapter_title": "بَابُ عَلَامَاتِ الْإِعْرَابِ (Bab Tanda-Tanda I'rab)",
+      "verse_number": 25,
+      "shadr": "وَجَمْعِ تَأْنِيثٍ كَمُسْلِمَاتُ",
+      "ajuz": "وَكُلِّ فِعْلٍ مُعْرَبٍ كَيَأْتِي",
+      "translation": "Dan pada Jamak Mu'annats Salim seperti 'Muslimatun', serta setiap Fi'il Mudhari' yang mu'rab seperti 'Ya'ti'.",
+      "explanation": "Jamak Mu'annats Salim (berakhiran ات) dan Fi'il Mudhari' yang tidak bertemu sesuatu di akhirnya juga dirafa'kan dengan Dhammah (baik tampak maupun dikira-kirakan seperti يَأْتِي)."
+    },
+    {
+      "chapter_id": 3,
+      "chapter_title": "بَابُ عَلَامَاتِ الْإِعْرَابِ (Bab Tanda-Tanda I'rab)",
+      "verse_number": 26,
+      "shadr": "وَالْوَاوُ فِي جَمْعِ الذُّكُورِ السَّالِمِ",
+      "ajuz": "كَالصَّالِحُونَ هُمْ أُولُو الْمَكَارِمِ",
+      "translation": "Dan tanda Wawu berada pada Jamak Mudzakkar Salim, seperti contoh: 'Ash-Shalihuna hum ulul-makarim' (orang-orang saleh itu pemilik kemuliaan).",
+      "explanation": "Jamak Mudzakkar Salim (jamak laki-laki beraturan yang diakhiri ونَ saat rafa') tanda rafa'-nya adalah huruf Wawu sebagai pengganti dhammah."
+    },
+    {
+      "chapter_id": 3,
+      "chapter_title": "بَابُ عَلَامَاتِ الْإِعْرَابِ (Bab Tanda-Tanda I'rab)",
+      "verse_number": 27,
+      "shadr": "كَمَا أَتَتْ فِي الْخَمْسَةِ الْأَسْمَاءِ",
+      "ajuz": "وَهْيَ الَّتِي تَأْتِي عَلَى الْوَلَاءِ",
+      "translation": "Sebagaimana tanda Wawu juga terdapat pada Asma'ul Khamsah (isim yang lima), yaitu isim-isim yang akan disebutkan secara berurutan:",
+      "explanation": "Asma'ul Khamsah (5 isim khusus) menggunakan huruf Wawu sebagai tanda rafa'-nya apabila memenuhi syarat (di-idhafahkan kepada selain Ya Mutakallim)."
+    },
+    {
+      "chapter_id": 3,
+      "chapter_title": "بَابُ عَلَامَاتِ الْإِعْرَابِ (Bab Tanda-Tanda I'rab)",
+      "verse_number": 28,
+      "shadr": "أَبٌ أَخٌ حَمٌ وَفُو وَذُو جَرَى",
+      "ajuz": "كُلٌّ مُضَافًا مُفْرَدًا مُكَبَّرَا",
+      "translation": "Yaitu: Abun (ayah), Akhun (saudara), Hamun (ipar), Fu (mulut), dan Dzu (pemilik), semuanya berlaku demikian jika di-idhafahkan, berbentuk mufrad, dan mukabbar (bukan tashghir).",
+      "explanation": "Contoh saat rafa': جَاءَ أَبُوكَ (ayahmu telah datang), tanda rafa'-nya adalah Wawu pada أَبُو."
+    },
+    {
+      "chapter_id": 3,
+      "chapter_title": "بَابُ عَلَامَاتِ الْإِعْرَابِ (Bab Tanda-Tanda I'rab)",
+      "verse_number": 29,
+      "shadr": "وَفِي الْمُثَنَّى نَحْوُ زَيْدَانِ الْأَلِفْ",
+      "ajuz": "وَالنُّونُ فِي الْمُضَارِعِ الَّذِي عُرِفْ",
+      "translation": "Dan pada Isim Mutsanna (kata ganda) seperti 'Zaidani', tanda rafa'-nya adalah Alif. Sedangkan tanda Nun tetap berada pada Fi'il Mudhari' yang dikenal (Af'alul Khamsah).",
+      "explanation": "Isim Mutsanna (contoh: طَالِبَانِ) dirafa'kan dengan Alif. Sedangkan Af'alul Khamsah dirafa'kan dengan tetapnya Nun (Tsubutun Nun)."
+    },
+    {
+      "chapter_id": 3,
+      "chapter_title": "بَابُ عَلَامَاتِ الْإِعْرَابِ (Bab Tanda-Tanda I'rab)",
+      "verse_number": 30,
+      "shadr": "بِيَفْعَلَانِ تَفْعَلَانِ أَنْتُمَا",
+      "ajuz": "وَيَفْعَلُونَ تَفْعَلُونَ مَعْهُمَا",
+      "translation": "Yaitu dengan wazan 'Yaf'alani', 'Taf'alani' (untuk kamu berdua), 'Yaf'aluna', dan 'Taf'aluna' bersama keduanya,",
+      "explanation": "Empat wazan pertama dari Af'alul Khamsah adalah Fi'il Mudhari' yang bertemu Alif Itsnain atau Wawu Jama'ah."
+    },
+    {
+      "chapter_id": 3,
+      "chapter_title": "بَابُ عَلَامَاتِ الْإِعْرَابِ (Bab Tanda-Tanda I'rab)",
+      "verse_number": 31,
+      "shadr": "وَتَفْعَلِينَ تَرْحَمِينَ حَالِي",
+      "ajuz": "وَاشْتَهَرَتْ بِالْخَمْسَةِ الْأَفْعَالِ",
+      "translation": "Serta wazan 'Taf'alina' seperti 'Tarhamina hali' (kamu perempuan menyayangi keadaanku). Dan kelima wazan ini terkenal dengan sebutan Af'alul Khamsah.",
+      "explanation": "Wazan kelima bertemu Ya Mukhathabah. Kelima wazan ini tanda rafa'-nya adalah tetapnya huruf Nun di akhir kata."
+    },
+    {
+      "chapter_id": 4,
+      "chapter_title": "بَابُ عَلَامَاتِ النَّصْبِ (Bab Tanda-Tanda Nashab)",
+      "verse_number": 32,
+      "shadr": "لِلنَّصْبِ خَمْسٌ وَهْيَ فَتْحَةٌ أَلِفْ",
+      "ajuz": "كَسْرٌ وَيَاءٌ ثُمَّ نُونٌ تَنْحَذِفْ",
+      "translation": "Untuk i'rab Nashab tandanya ada lima, yaitu: Fathah, Alif, Kasrah, Ya, kemudian dibuangnya huruf Nun (Hadzfun Nun).",
+      "explanation": "Fathah adalah tanda asli bagi i'rab Nashab, sedangkan empat sisanya (Alif, Kasrah, Ya, dan Hadzfun Nun) adalah tanda pengganti."
+    },
+    {
+      "chapter_id": 4,
+      "chapter_title": "بَابُ عَلَامَاتِ النَّصْبِ (Bab Tanda-Tanda Nashab)",
+      "verse_number": 33,
+      "shadr": "فَانْصِبْ بِفَتْحٍ مَا بِضَمٍّ قَدْ رُفِعْ",
+      "ajuz": "إِلَّا كَهِنْدَاتٍ فَفَتْحُهُ مُنِعْ",
+      "translation": "Maka nashabkanlah dengan Fathah setiap kata yang tadinya dirafa'kan dengan Dhammah, kecuali kata seperti 'Hindatun' (Jamak Mu'annats Salim), maka harakat fathahnya dilarang.",
+      "explanation": "Isim Mufrad, Jamak Taksir, dan Fi'il Mudhari' Mu'rab (yang dirafa'kan dengan dhammah) dinashabkan dengan Fathah, kecuali Jamak Mu'annats Salim."
+    },
+    {
+      "chapter_id": 4,
+      "chapter_title": "بَابُ عَلَامَاتِ النَّصْبِ (Bab Tanda-Tanda Nashab)",
+      "verse_number": 34,
+      "shadr": "وَاجْعَلْ لِنَصْبِ الْخَمْسَةِ الْأَسْمَا أَلِفْ",
+      "ajuz": "وَانْصِبْ بِكَسْرٍ جَمْعَ تَأْنِيثٍ عُرِفْ",
+      "translation": "Dan jadikanlah Alif sebagai tanda nashab bagi Asma'ul Khamsah, serta nashabkanlah dengan Kasrah bagi Jamak Mu'annats Salim yang telah dikenal.",
+      "explanation": "Contoh Asma'ul Khamsah saat nashab: رَأَيْتُ أَبَاكَ (tanda nashabnya Alif). Contoh Jamak Mu'annats Salim saat nashab: خَلَقَ اللَّهُ السَّمَاوَاتِ (tanda nashabnya Kasrah)."
+    },
+    {
+      "chapter_id": 4,
+      "chapter_title": "بَابُ عَلَامَاتِ النَّصْبِ (Bab Tanda-Tanda Nashab)",
+      "verse_number": 35,
+      "shadr": "وَالنَّصْبُ فِي الِاسْمِ الَّذِي قَدْ ثُنِّيَا",
+      "ajuz": "وَجَمْعِ تَذْكِيرٍ مُصَحَّحٍ بِيَا",
+      "translation": "Dan tanda nashab pada isim yang dimutsannakan (kata ganda) dan Jamak Mudzakkar Salim adalah dengan huruf Ya.",
+      "explanation": "Pada Isim Mutsanna huruf sebelum Ya difathahkan (مُسْلِمَيْنِ), sedangkan pada Jamak Mudzakkar Salim huruf sebelum Ya dikasrahkan (مُسْلِمِينَ)."
+    },
+    {
+      "chapter_id": 4,
+      "chapter_title": "بَابُ عَلَامَاتِ النَّصْبِ (Bab Tanda-Tanda Nashab)",
+      "verse_number": 36,
+      "shadr": "وَالْخَمْسَةُ الْأَفْعَالُ حَيْثُ تَنْتَصِبْ",
+      "ajuz": "فَحَذْفُ نُونِ الرَّفْعِ مُطْلَقًا يَجِبْ",
+      "translation": "Dan Af'alul Khamsah (fi'il yang lima) apabila dinashabkan, maka membuang huruf Nun tanda rafa' secara mutlak hukumnya wajib.",
+      "explanation": "Contohnya: لَنْ يَفْعَلُوا (asalnya يَفْعَلُونَ, huruf Nun-nya dibuang karena kemasukan amil nashab لَنْ)."
+    }
+  ],
+  "irab_challenges": [
+    {
+      "id": "irab-1-1",
+      "chapter_id": 1,
+      "sentence": "قَدْ قَامَتْ زَيْنَبُ فِي الْمَسْجِدِ",
+      "target_word": "الْمَسْجِدِ",
+      "word_type": "Isim",
+      "irab_state": "Jar (Khafadh)",
+      "irab_sign": "Kasrah",
+      "clue": "Perhatikan awalan ال dan huruf فِي sebelumnya.",
+      "full_explanation": "الْمَسْجِدِ adalah Isim (tandanya diawali ال dan didahului huruf jar فِي). Kedudukannya Majrur karena huruf فِي, dan tanda jar-nya adalah Kasrah karena merupakan Isim Mufrad."
+    },
+    {
+      "id": "irab-1-2",
+      "chapter_id": 1,
+      "sentence": "قَدْ قَامَتْ زَيْنَبُ فِي الْمَسْجِدِ",
+      "target_word": "قَامَتْ",
+      "word_type": "Fi'il",
+      "irab_state": "Mabni (Fathah)",
+      "irab_sign": "Fathah (pada huruf Mim)",
+      "clue": "Perhatikan huruf تْ sukun di akhir kata dan قَدْ sebelumnya.",
+      "full_explanation": "قَامَتْ adalah Fi'il Madhi (tandanya didahului قَدْ dan diakhiri Ta Ta'nits Sakinah تْ). Hukumnya Mabni 'alal Fathi (tetap berharakat fathah pada huruf Mim-nya)."
+    },
+    {
+      "id": "irab-1-3",
+      "chapter_id": 1,
+      "sentence": "قَدْ قَامَتْ زَيْنَبُ فِي الْمَسْجِدِ",
+      "target_word": "فِي",
+      "word_type": "Harf",
+      "irab_state": "Mabni (Sukun)",
+      "irab_sign": "Sukun",
+      "clue": "Kata ini tidak bisa diberi tanwin maupun ال.",
+      "full_explanation": "فِي adalah Huruf Jar (tidak menerima tanda Isim maupun tanda Fi'il). Hukum seluruh huruf adalah Mabni, dan فِي mabni di atas sukun."
+    },
+    {
+      "id": "irab-1-4",
+      "chapter_id": 1,
+      "sentence": "جَاءَ رَجُلٌ كَرِيمٌ",
+      "target_word": "رَجُلٌ",
+      "word_type": "Isim",
+      "irab_state": "Rafa'",
+      "irab_sign": "Dhammah",
+      "clue": "Lihat harakat akhir kata ini yang bertanwin.",
+      "full_explanation": "رَجُلٌ adalah Isim (tandanya bertanwin). Kedudukannya sebagai Fa'il (subjek pelaku) yang hukumnya Marfu', dan tanda rafa'-nya adalah Dhammah."
+    },
+    {
+      "id": "irab-2-1",
+      "chapter_id": 2,
+      "sentence": "يَكْتُبُ الطَّالِبُ الدَّرْسَ",
+      "target_word": "يَكْتُبُ",
+      "word_type": "Fi'il (Mudhari')",
+      "irab_state": "Rafa'",
+      "irab_sign": "Dhammah",
+      "clue": "Fi'il Mudhari' yang tidak bersambung dengan Nun Taukid/Niswah hukumnya Mu'rab.",
+      "full_explanation": "يَكْتُبُ adalah Fi'il Mudhari' yang Mu'rab karena terbebas dari Nun Taukid dan Nun Niswah. Kedudukannya Marfu' karena sunyi dari amil nashab dan jazm, dengan tanda dhammah."
+    },
+    {
+      "id": "irab-2-2",
+      "chapter_id": 2,
+      "sentence": "يَكْتُبُ الطَّالِبُ الدَّرْسَ",
+      "target_word": "الدَّرْسَ",
+      "word_type": "Isim (Mu'rab)",
+      "irab_state": "Nashab",
+      "irab_sign": "Fathah",
+      "clue": "Isim tidak bisa menerima i'rab Jazm, lihat harakat akhirnya.",
+      "full_explanation": "الدَّرْسَ adalah Isim Mu'rab yang berkedudukan sebagai Maf'ul Bih (objek). Hukumnya Manshub dan tanda nashab-nya adalah Fathah."
+    },
+    {
+      "id": "irab-2-3",
+      "chapter_id": 2,
+      "sentence": "لَمْ يَذْهَبْ خَالِدٌ إِلَى السُّوقِ",
+      "target_word": "يَذْهَبْ",
+      "word_type": "Fi'il (Mudhari')",
+      "irab_state": "Jazm",
+      "irab_sign": "Sukun",
+      "clue": "I'rab Jazm hanya khusus masuk pada kata kerja (Fi'il).",
+      "full_explanation": "يَذْهَبْ adalah Fi'il Mudhari' yang dijazmkan oleh amil jazm لَمْ. Tanda jazm-nya adalah Sukun."
+    },
+    {
+      "id": "irab-2-4",
+      "chapter_id": 2,
+      "sentence": "هَذَا كِتَابٌ جَدِيدٌ",
+      "target_word": "هَذَا",
+      "word_type": "Isim (Mabni)",
+      "irab_state": "Mabni (Sukun)",
+      "irab_sign": "Tetap / Tidak Berubah",
+      "clue": "Isim Isyarah (kata tunjuk) menyerupai huruf sehingga akhirnya tidak berubah.",
+      "full_explanation": "هَذَا adalah Isim Isyarah. Karena menyerupai huruf dalam hal makna isyarat, maka ia termasuk Isim Mabni (tetap berakhiran sukun pada alif) meskipun menempati posisi Mubtada (Rafa')."
+    },
+    {
+      "id": "irab-3-1",
+      "chapter_id": 3,
+      "sentence": "حَضَرَ الْمُسْلِمُونَ إِلَى الْمَسْجِدِ",
+      "target_word": "الْمُسْلِمُونَ",
+      "word_type": "Isim (Jamak Mudzakkar Salim)",
+      "irab_state": "Rafa'",
+      "irab_sign": "Wawu",
+      "clue": "Perhatikan akhiran ونَ pada kata benda jamak laki-laki.",
+      "full_explanation": "الْمُسْلِمُونَ adalah Fa'il (subjek) yang hukumnya Marfu'. Karena merupakan Jamak Mudzakkar Salim, maka tanda rafa'-nya adalah huruf Wawu sebagai pengganti dhammah."
+    },
+    {
+      "id": "irab-3-2",
+      "chapter_id": 3,
+      "sentence": "جَاءَ أَبُوكَ مِنَ السَّفَرِ",
+      "target_word": "أَبُوكَ",
+      "word_type": "Isim (Asma'ul Khamsah)",
+      "irab_state": "Rafa'",
+      "irab_sign": "Wawu",
+      "clue": "Kata ini termasuk salah satu dari Asma'ul Khamsah yang di-idhafahkan.",
+      "full_explanation": "أَبُو adalah Fa'il yang Marfu', dan tanda rafa'-nya adalah Wawu karena termasuk Asma'ul Khamsah (memenuhi syarat: mufrad, mukabbar, dan mudhaf kepada selain Ya Mutakallim)."
+    },
+    {
+      "id": "irab-3-3",
+      "chapter_id": 3,
+      "sentence": "الطَّالِبَانِ مُجْتَهِدَانِ",
+      "target_word": "الطَّالِبَانِ",
+      "word_type": "Isim (Mutsanna)",
+      "irab_state": "Rafa'",
+      "irab_sign": "Alif",
+      "clue": "Kata ini menunjukkan makna ganda (dua orang pelajar).",
+      "full_explanation": "الطَّالِبَانِ berkedudukan sebagai Mubtada yang hukumnya Marfu'. Karena berbentuk Isim Mutsanna (ganda), tanda rafa'-nya adalah huruf Alif."
+    },
+    {
+      "id": "irab-3-4",
+      "chapter_id": 3,
+      "sentence": "الْأَوْلَادُ يَلْعَبُونَ فِي السَّاحَةِ",
+      "target_word": "يَلْعَبُونَ",
+      "word_type": "Fi'il (Af'alul Khamsah)",
+      "irab_state": "Rafa'",
+      "irab_sign": "Tsubutun Nun (Tetapnya Nun)",
+      "clue": "Fi'il Mudhari' berwazan يَفْعَلُونَ tidak didahului amil nashab/jazm.",
+      "full_explanation": "يَلْعَبُونَ adalah Fi'il Mudhari' yang Marfu' (sunyi dari amil nashab dan jazm). Karena termasuk Af'alul Khamsah, tanda rafa'-nya adalah tetapnya huruf Nun (Tsubutun Nun)."
+    },
+    {
+      "id": "irab-4-1",
+      "chapter_id": 4,
+      "sentence": "رَأَيْتُ أَخَاكَ فِي الْمَدْرَسَةِ",
+      "target_word": "أَخَاكَ",
+      "word_type": "Isim (Asma'ul Khamsah)",
+      "irab_state": "Nashab",
+      "irab_sign": "Alif",
+      "clue": "Kata ini menjadi objek (Maf'ul Bih) dan termasuk Asma'ul Khamsah.",
+      "full_explanation": "أَخَا berkedudukan sebagai Maf'ul Bih (objek) yang hukumnya Manshub. Karena termasuk Asma'ul Khamsah, tanda nashab-nya adalah huruf Alif."
+    },
+    {
+      "id": "irab-4-2",
+      "chapter_id": 4,
+      "sentence": "خَلَقَ اللَّهُ السَّمَاوَاتِ وَالْأَرْضَ",
+      "target_word": "السَّمَاوَاتِ",
+      "word_type": "Isim (Jamak Mu'annats Salim)",
+      "irab_state": "Nashab",
+      "irab_sign": "Kasrah",
+      "clue": "Jamak Mu'annats Salim tidak pernah berharakat fathah saat nashab.",
+      "full_explanation": "السَّمَاوَاتِ adalah Maf'ul Bih yang hukumnya Manshub. Karena berbentuk Jamak Mu'annats Salim, tanda nashab-nya adalah Kasrah sebagai pengganti fathah."
+    },
+    {
+      "id": "irab-4-3",
+      "chapter_id": 4,
+      "sentence": "أَكْرَمَ الْأُسْتَاذُ الْمُجْتَهِدِينَ",
+      "target_word": "الْمُجْتَهِدِينَ",
+      "word_type": "Isim (Jamak Mudzakkar Salim)",
+      "irab_state": "Nashab",
+      "irab_sign": "Ya",
+      "clue": "Perhatikan huruf sebelum Ya berharakat kasrah dan diakhiri nun fathah.",
+      "full_explanation": "الْمُجْتَهِدِينَ berkedudukan sebagai Maf'ul Bih yang Manshub. Karena merupakan Jamak Mudzakkar Salim, tanda nashab-nya adalah huruf Ya."
+    },
+    {
+      "id": "irab-4-4",
+      "chapter_id": 4,
+      "sentence": "لَنْ يَنْجَحَ الْكَسْلَانُ وَلَنْ يَفُوزُوا",
+      "target_word": "يَفُوزُوا",
+      "word_type": "Fi'il (Af'alul Khamsah)",
+      "irab_state": "Nashab",
+      "irab_sign": "Hadzfun Nun (Membuang Nun)",
+      "clue": "Asal katanya adalah يَفُوزُونَ, namun didahului huruf nashab لَنْ.",
+      "full_explanation": "يَفُوزُوا adalah Fi'il Mudhari' dari Af'alul Khamsah yang dinashabkan oleh لَنْ. Tanda nashab-nya adalah membuang huruf Nun (Hadzfun Nun)."
+    }
+  ]
+}

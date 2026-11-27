@@ -1,0 +1,6 @@
+{
+  "name": "Hafalan Al-Imrithi & Latihan I'rab",
+  "description": "Aplikasi belajar hafalan Nazhom Al-Imrithi, susun bait, dan latihan i'rab bertahap secara lokal dan offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
