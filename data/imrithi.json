@@ -29,6 +29,18 @@
       "title": "بَابُ عَلَامَاتِ النَّصْبِ (Bab Tanda-Tanda Nashab)",
       "arabic_title": "بَابُ عَلَامَاتِ النَّصْبِ",
       "indonesian_title": "Bab Tanda-Tanda Nashab"
+    },
+    {
+      "id": 5,
+      "title": "بَابُ عَلَامَاتِ الْخَفْضِ (Bab 'Alamat al-Khafadh)",
+      "arabic_title": "بَابُ عَلَامَاتِ الْخَفْضِ",
+      "indonesian_title": "Bab 'Alamat al-Khafadh"
+    },
+    {
+      "id": 6,
+      "title": "بَابُ عَلَامَاتِ الْجَزْمِ (Bab 'Alamat al-Jazm)",
+      "arabic_title": "بَابُ عَلَامَاتِ الْجَزْمِ",
+      "indonesian_title": "Bab 'Alamat al-Jazm"
     }
   ],
   "verses": [
@@ -355,7 +367,106 @@
       "ajuz": "فَحَذْفُ نُونِ الرَّفْعِ مُطْلَقًا يَجِبْ",
       "translation": "Dan Af'alul Khamsah (fi'il yang lima) apabila dinashabkan, maka membuang huruf Nun tanda rafa' secara mutlak hukumnya wajib.",
       "explanation": "Contohnya: لَنْ يَفْعَلُوا (asalnya يَفْعَلُونَ, huruf Nun-nya dibuang karena kemasukan amil nashab لَنْ)."
-    }
+    }, 
+    {
+    "chapter_id": 5,
+    "chapter_title": "بَابُ عَلَامَاتِ الْخَفْضِ (Bab 'Alamat al-Khafadh)",
+    "verse_number": 37,
+    "shadr": "عَلَامَةُ الْخَفْضِ الَّتِي بِهَا انْضَبَطْ",
+    "ajuz": "كَسْرٌ وَيَاءٌ ثُمَّ فَتْحَةٌ فَقَطْ",
+    "translation": "Tanda i'rab khafadh (jar) yang menjadi patokan bakunya ada tiga saja: yaitu kasrah, ya', kemudian fathah.",
+    "explanation": "Tanda i'rab khafadh ada 3: Kasrah (tanda asli), sedangkan Ya' dan Fathah adalah tanda pengganti (niyabah)."
+  },
+  {
+    "chapter_id": 5,
+    "chapter_title": "بَابُ عَلَامَاتِ الْخَفْضِ (Bab 'Alamat al-Khafadh)",
+    "verse_number": 38,
+    "shadr": "فَالْخَفْضُ بِالْكَسْرِ لِمَا قَدْ انْصَرَفْ",
+    "ajuz": "مِنْ مُفْرَدٍ وَجَمْعِ تَكْسِيرٍ عُرِفْ",
+    "translation": "Maka khafadh dengan harakat kasrah berlaku bagi isim yang menerima tanwin (munsharif), yaitu dari isim mufrad dan jamak taksir yang telah diketahui.",
+    "explanation": "Kasrah menjadi tanda khafadh di 3 tempat: (1) Isim Mufrad Munsharif, (2) Jamak Taksir Munsharif, dan (3) Jamak Mu'annats Salim (pada bait berikutnya)."
+  },
+  {
+    "chapter_id": 5,
+    "chapter_title": "بَابُ عَلَامَاتِ الْخَفْضِ (Bab 'Alamat al-Khafadh)",
+    "verse_number": 39,
+    "shadr": "وَجَمْعِ تَأْنِيثٍ سَلِيمِ الْمَبْنَى",
+    "ajuz": "وَاخْفِضْ بِيَاءٍ يَا أَخِي الْمُثَنَّى",
+    "translation": "Serta jamak mu'annats salim yang selamat bentuk tunggalnya. Dan khafadh-kanlah dengan huruf ya' wahai saudaraku pada isim mutsanna (tatsniyah),",
+    "explanation": "Huruf Ya' menjadi tanda khafadh di 3 tempat: (1) Isim Tatsniyah/Mutsanna, (2) Jamak Mudzakkar Salim, dan (3) Asma'ul Khamsah."
+  },
+  {
+    "chapter_id": 5,
+    "chapter_title": "بَابُ عَلَامَاتِ الْخَفْضِ (Bab 'Alamat al-Khafadh)",
+    "verse_number": 40,
+    "shadr": "وَالْجَمْعَ وَالْخَمْسَةَ فَاغْنَمْ ذَا اعْتِرَافْ",
+    "ajuz": "وَاخْفِضْ بِفَتْحٍ كُلَّ مَا لَا يَنْصَرِفْ",
+    "translation": "Juga jamak (mudzakkar salim) dan asma'ul khamsah—maka ambillah faedah ini dengan penuh pengakuan. Dan khafadh-kanlah dengan harakat fathah setiap isim yang tidak menerima tanwin (ghairu munsharif).",
+    "explanation": "Fathah menjadi tanda khafadh pada 1 tempat saja, yaitu Isim Ghairu Munsharif (isim yang tidak bertanwin), dengan syarat tidak kemasukan 'Al' dan tidak di-idhafah-kan."
+  },
+  {
+    "chapter_id": 5,
+    "chapter_title": "بَابُ عَلَامَاتِ الْخَفْضِ (Bab 'Alamat al-Khafadh)",
+    "verse_number": 41,
+    "shadr": "مِمَّا بِوَصْفِ الْفِعْلِ صَارَ يَتَّصِفْ",
+    "ajuz": "بِأَنْ يَحُوزَ عِلَّتَيْنِ تَخْتَلِفْ",
+    "translation": "Yaitu dari kalangan isim yang menjadi bersifat dengan sifat fi'il (tidak menerima tanwin dan kasrah), karena memiliki dua 'illat (sebab) yang berbeda (atau satu 'illat yang menempati posisi dua 'illat).",
+    "explanation": "Isim Ghairu Munsharif menyerupai fi'il karena memiliki 2 'illat far'iyyah (cabang) dari lafazh dan makna, seperti nama perempuan (فَاطِمَةَ) atau wazan fi'il + nama orang (أَحْمَدَ)."
+  },
+  {
+    "chapter_id": 6,
+    "chapter_title": "بَابُ عَلَامَاتِ الْجَزْمِ (Bab 'Alamat al-Jazm)",
+    "verse_number": 42,
+    "shadr": "وَالْجَزْمُ فِي الْأَفْعَالِ بِالسُّكُونِ",
+    "ajuz": "أَوْ حَذْفِ حَرْفِ عِلَّةٍ أَوْ نُونِ",
+    "translation": "Adapun i'rab jazm pada fi'il-fi'il (mudhari') ditandai dengan sukun, atau membuang huruf 'illat, atau membuang huruf nun.",
+    "explanation": "I'rab Jazm khusus hanya masuk pada Fi'il Mudhari'. Tandanya ada 2 pokok: Sukun (tanda asli) dan Hadzfu/Membuang (membuang huruf 'illat atau membuang nun rafa')."
+  },
+  {
+    "chapter_id": 6,
+    "chapter_title": "بَابُ عَلَامَاتِ الْجَزْمِ (Bab 'Alamat al-Jazm)",
+    "verse_number": 43,
+    "shadr": "فَحَذْفُ نُونِ الرَّفْعِ قَطْعًا يَلْزَمُ",
+    "ajuz": "فِي الْخَمْسَةِ الْأَفْعَالِ حَيْثُ تُجْزَمُ",
+    "translation": "Maka membuang huruf nun tanda rafa' secara pasti wajib dilakukan pada Af'alul Khamsah (fi'il yang lima) sekiranya ia dijazmkan.",
+    "explanation": "Af'alul Khamsah (يَفْعَلَانِ، تَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلُونَ، تَفْعَلِينَ) ketika dijazmkan, tandanya adalah membuang huruf Nun (حَذْفُ النُّونِ), contoh: لَمْ يَفْعَلُوا."
+  },
+  {
+    "chapter_id": 6,
+    "chapter_title": "بَابُ عَلَامَاتِ الْجَزْمِ (Bab 'Alamat al-Jazm)",
+    "verse_number": 44,
+    "shadr": "وَبِالسُّكُونِ اجْزِمْ مُضَارِعًا سَلِمْ",
+    "ajuz": "مِنْ كَوْنِهِ بِحَرْفِ عِلَّةٍ خُتِمْ",
+    "translation": "Dan jazm-kanlah dengan sukun pada fi'il mudhari' yang selamat dari keadaan huruf akhirnya berupa huruf 'illat (yakni fi'il mudhari' shahih akhir).",
+    "explanation": "Sukun menjadi tanda jazm pada Fi'il Mudhari' Shahih Akhir (huruf akhirnya bukan alif, wawu, atau ya'), contoh: لَمْ يَضْرِبْ."
+  },
+  {
+    "chapter_id": 6,
+    "chapter_title": "بَابُ عَلَامَاتِ الْجَزْمِ (Bab 'Alamat al-Jazm)",
+    "verse_number": 45,
+    "shadr": "إِمَّا بِوَاوٍ أَوْ بِيَاءٍ أَوْ أَلِفْ",
+    "ajuz": "وَجَزْمُ مُعْتَلٍّ بِهَا أَنْ تَنْحَذِفْ",
+    "translation": "Baik huruf 'illat itu berupa wawu, ya', atau alif. Dan tanda jazm fi'il mu'tal (yang berakhiran huruf 'illat) adalah dengan dibuangnya huruf 'illat tersebut.",
+    "explanation": "Fi'il Mudhari' Mu'tal Akhir (berakhiran و، ي، ا) tanda jazm-nya adalah Hadzfu Harfil 'Illah (membuang huruf 'illat), contoh: لَمْ يَدْعُ، لَمْ يَرْمِ، لَمْ يَخْشَ."
+  },
+  {
+    "chapter_id": 6,
+    "chapter_title": "بَابُ عَلَامَاتِ الْجَزْمِ (Bab 'Alamat al-Jazm)",
+    "verse_number": 46,
+    "shadr": "وَنَصْبُ ذِي وَاوٍ وَيَاءٍ يَظْهَرُ",
+    "ajuz": "وَمَا سِوَاهُ فِي الثَّلَاثِ قَدَّرُوا",
+    "translation": "Dan tanda nashab fi'il mu'tal yang berakhiran wawu dan ya' itu tampak jelas (fathah zhahirah), sedangkan selain itu pada ketiga keadaan i'rab (rafa', nashab, jar/jazm yang muqaddarah) para ulama mengira-ngirakannya (taqdir).",
+    "explanation": "Fi'il mu'tal wawu (لَنْ يَدْعُوَ) dan ya' (لَنْ يَرْمِيَ) nashab-nya tampak jelas (zhahirah) karena ringan diucapkan. Adapun rafa'-nya (يَدْعُو، يَرْمِي) serta rafa'/nashab mu'tal alif (يَخْشَى) dikira-kirakan (muqaddarah)."
+  },
+  {
+    "chapter_id": 6,
+    "chapter_title": "بَابُ عَلَامَاتِ الْجَزْمِ (Bab 'Alamat al-Jazm)",
+    "verse_number": 47,
+    "shadr": "فَنَحْوُ يَغْزُو يَهْتَدِي يَخْشَى خُتِمْ",
+    "ajuz": "بِعِلَّةٍ وَغَيْرُهُ مِنْهَا سَلِمْ",
+    "translation": "Maka contoh seperti يَغْزُو (berakhiran wawu), يَهْتَدِي (berakhiran ya'), dan يَخْشَى (berakhiran alif) adalah fi'il yang diakhiri huruf 'illat, sedangkan selain contoh tersebut selamat darinya (fi'il shahih akhir).",
+    "explanation": "Tiga contoh klasik fi'il mu'tal akhir dalam Nadhom Al-Imrithi: يَغْزُو (mu'tal wawu), يَهْتَدِي (mu'tal ya'), dan يَخْشَى (mu'tal alif)."
+  }
   ],
   "irab_challenges": [
     {
@@ -533,6 +644,66 @@
       "irab_sign": "Hadzfun Nun (Membuang Nun)",
       "clue": "Asal katanya adalah يَفُوزُونَ, namun didahului huruf nashab لَنْ.",
       "full_explanation": "يَفُوزُوا adalah Fi'il Mudhari' dari Af'alul Khamsah yang dinashabkan oleh لَنْ. Tanda nashab-nya adalah membuang huruf Nun (Hadzfun Nun)."
-    }
+    },
+    {
+    "chapter_id": 5,
+    "sentence": "مَرَرْتُ بِمَسَاجِدَ كَثِيرَةٍ",
+    "target_word": "بِمَسَاجِدَ",
+    "word_type": "Isim Ghairu Munsharif",
+    "irab_state": "Khafadh (Jar)",
+    "irab_sign": "Fathah (Pengganti Kasrah)",
+    "clue": "Kata مَسَاجِدَ berpola Shighah Muntahal Jumu' (tidak menerima tanwin dan kasrah) dan didahului huruf jar بِ.",
+    "full_explanation": "بِمَسَاجِدَ ber-i'rab khafadh/jar karena didahului huruf jar بِ. Tanda khafadh-nya adalah Fathah sebagai pengganti kasrah karena termasuk Isim Ghairu Munsharif."
+  },
+  {
+    "chapter_id": 5,
+    "sentence": "سَلَّمْتُ عَلَى الْمُسْلِمِينَ فِي الْمَسْجِدِ",
+    "target_word": "الْمُسْلِمِينَ",
+    "word_type": "Isim (Jamak Mudzakkar Salim)",
+    "irab_state": "Khafadh (Jar)",
+    "irab_sign": "Huruf Ya'",
+    "clue": "Didahului huruf jar عَلَى dan menunjukkan arti laki-laki banyak beraturan.",
+    "full_explanation": "الْمُسْلِمِينَ di-jar-kan oleh huruf عَلَى. Karena berbentuk Jamak Mudzakkar Salim, tanda khafadh-nya menggunakan huruf Ya'."
+  },
+  {
+    "chapter_id": 5,
+    "sentence": "ذَهَبْتُ إِلَى أَبِيكَ وَأَخِيكَ",
+    "target_word": "أَبِيكَ",
+    "word_type": "Isim (Asma'ul Khamsah)",
+    "irab_state": "Khafadh (Jar)",
+    "irab_sign": "Huruf Ya'",
+    "clue": "Salah satu dari Asma'ul Khamsah yang disandarkan (mudhaf) kepada dhamir كَ setelah huruf jar إِلَى.",
+    "full_explanation": "أَبِيكَ ber-i'rab khafadh karena didahului huruf jar إِلَى. Tanda khafadh-nya adalah huruf Ya' karena termasuk Asma'ul Khamsah."
+  },
+  {
+    "chapter_id": 6,
+    "sentence": "لَمْ يَضْرِبْ زَيْدٌ الْكَلْبَ",
+    "target_word": "يَضْرِبْ",
+    "word_type": "Fi'il Mudhari' Shahih Akhir",
+    "irab_state": "Jazm",
+    "irab_sign": "Sukun",
+    "clue": "Didahului amil jazm لَمْ dan huruf akhirnya bukan huruf 'illat.",
+    "full_explanation": "يَضْرِبْ adalah Fi'il Mudhari' Shahih Akhir yang dijazmkan oleh لَمْ, sehingga tanda jazm-nya adalah Sukun."
+  },
+  {
+    "chapter_id": 6,
+    "sentence": "لَا تَخْشَ إِلَّا اللّٰهَ",
+    "target_word": "تَخْشَ",
+    "word_type": "Fi'il Mudhari' Mu'tal Akhir",
+    "irab_state": "Jazm",
+    "irab_sign": "Hadzfu Harfil 'Illah (Membuang Huruf 'Illat)",
+    "clue": "Asal katanya adalah تَخْشَى (berakhiran alif), lalu kemasukan لَا Nahiyah.",
+    "full_explanation": "تَخْشَ dijazmkan oleh لَا Nahiyah. Karena termasuk Fi'il Mudhari' Mu'tal Akhir (berakhiran alif), tanda jazm-nya adalah membuang huruf 'illat (Alif)."
+  },
+  {
+    "chapter_id": 6,
+    "sentence": "الطُّلَّابُ لَمْ يَكْتُبُوا الدَّرْسَ",
+    "target_word": "يَكْتُبُوا",
+    "word_type": "Fi'il (Af'alul Khamsah)",
+    "irab_state": "Jazm",
+    "irab_sign": "Hadzfun Nun (Membuang Nun)",
+    "clue": "Asal katanya adalah يَكْتُبُونَ, namun didahului amil jazm لَمْ.",
+    "full_explanation": "يَكْتُبُوا adalah Fi'il Mudhari' dari Af'alul Khamsah yang dijazmkan oleh لَمْ. Tanda jazm-nya adalah membuang huruf Nun (Hadzfun Nun)."
+  }
   ]
 }
