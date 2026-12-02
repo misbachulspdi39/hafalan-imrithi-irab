@@ -41,6 +41,12 @@
       "title": "بَابُ عَلَامَاتِ الْجَزْمِ (Bab 'Alamat al-Jazm)",
       "arabic_title": "بَابُ عَلَامَاتِ الْجَزْمِ",
       "indonesian_title": "Bab 'Alamat al-Jazm"
+    },
+    {
+      "id": 7,
+      "title": "فَصْلٌ فِي الْمُعْرَبَاتِ (Fashl al-Mu'rabat)",
+      "arabic_title": "فَصْلٌ فِي الْمُعْرَبَاتِ",
+      "indonesian_title": "Fashl al-Mu'rabat"
     }
   ],
   "verses": [
@@ -458,6 +464,7 @@
     "translation": "Dan tanda nashab fi'il mu'tal yang berakhiran wawu dan ya' itu tampak jelas (fathah zhahirah), sedangkan selain itu pada ketiga keadaan i'rab (rafa', nashab, jar/jazm yang muqaddarah) para ulama mengira-ngirakannya (taqdir).",
     "explanation": "Fi'il mu'tal wawu (لَنْ يَدْعُوَ) dan ya' (لَنْ يَرْمِيَ) nashab-nya tampak jelas (zhahirah) karena ringan diucapkan. Adapun rafa'-nya (يَدْعُو، يَرْمِي) serta rafa'/nashab mu'tal alif (يَخْشَى) dikira-kirakan (muqaddarah)."
   },
+  
   {
     "chapter_id": 6,
     "chapter_title": "بَابُ عَلَامَاتِ الْجَزْمِ (Bab 'Alamat al-Jazm)",
@@ -466,7 +473,97 @@
     "ajuz": "بِعِلَّةٍ وَغَيْرُهُ مِنْهَا سَلِمْ",
     "translation": "Maka contoh seperti يَغْزُو (berakhiran wawu), يَهْتَدِي (berakhiran ya'), dan يَخْشَى (berakhiran alif) adalah fi'il yang diakhiri huruf 'illat, sedangkan selain contoh tersebut selamat darinya (fi'il shahih akhir).",
     "explanation": "Tiga contoh klasik fi'il mu'tal akhir dalam Nadhom Al-Imrithi: يَغْزُو (mu'tal wawu), يَهْتَدِي (mu'tal ya'), dan يَخْشَى (mu'tal alif)."
-  }
+  },
+  {
+      "chapter_id": 7,
+      "chapter_title": "فَصْلٌ فِي الْمُعْرَبَاتِ (Fashl al-Mu'rabat)",
+      "verse_number": 48,
+      "shadr": "فَصْلٌ وَكُلُّ مُعْرَبٍ قَدْ قُسِّمَا",
+      "ajuz": "قِسْمَيْنِ كُلٌّ مِّنْهُمَا قَدْ عُلِمَا",
+      "translation": "Fasal: Setiap kalimat yang mu'rab (berubah akhirnya) terbagi menjadi dua bagian, yang masing-masing dari keduanya telah diketahui rinciannya.",
+      "explanation": "Fashl al-Mu'rabat merupakan ringkasan (ikhtisar) dari seluruh bab tanda-tanda i'rab sebelumnya, membagi kalimat mu'rab menjadi 2 kelompok besar: yang di-i'rab dengan harakat dan yang di-i'rab dengan huruf."
+    },
+    {
+      "chapter_id": 7,
+      "chapter_title": "فَصْلٌ فِي الْمُعْرَبَاتِ (Fashl al-Mu'rabat)",
+      "verse_number": 49,
+      "shadr": "قِسْمٌ يُعْرَبُ بِالْحَرَكَاتِ",
+      "ajuz": "وَقِسْمٌ يُعْرَبُ بِالْحُرُوفِ يَأْتِي",
+      "translation": "Bagian pertama adalah kalimat yang di-i'rab dengan harakat (Dhammah, Fathah, Kasrah, dan Sukun), dan bagian kedua adalah kalimat yang di-i'rab dengan huruf yang akan dijelaskan berikutnya.",
+      "explanation": "Pembagian dua kelompok mu'rab: (1) Mu'rab bil Harakat (4 jenis kalimat) dan (2) Mu'rab bil Huruf (4 jenis kalimat)."
+    },
+    {
+      "chapter_id": 7,
+      "chapter_title": "فَصْلٌ فِي الْمُعْرَبَاتِ (Fashl al-Mu'rabat)",
+      "verse_number": 50,
+      "shadr": "فَالْأَوَّلُ الْأَرْبَعَةُ الْأَقْسَامِ",
+      "ajuz": "فَاسْمٌ مُفْرَدٌ وَجَمْعُ تَكْسِيرٍ يَلِي",
+      "translation": "Maka bagian yang pertama (yang di-i'rab dengan harakat) mencakup empat macam kalimat: yaitu Isim Mufrad dan Jamak Taksir yang mengiringinya,",
+      "explanation": "Dua dari empat kelompok Mu'rab bil Harakat adalah Isim Mufrad (contoh: زَيْدٌ) dan Jamak Taksir (contoh: الرِّجَالُ)."
+    },
+    {
+      "chapter_id": 7,
+      "chapter_title": "فَصْلٌ فِي الْمُعْرَبَاتِ (Fashl al-Mu'rabat)",
+      "verse_number": 51,
+      "shadr": "وَجَمْعُ تَأْنِيثٍ سَلِيمٌ قَدْ جُمِعْ",
+      "ajuz": "وَالْفِعْلُ ذُو التَّجْرِيدِ نَحْوُ يَصْنَعُ",
+      "translation": "Serta Jamak Mu'annats Salim yang telah dikumpulkan dengan alif dan ta', dan Fi'il Mudhari' yang sunyi (dari amil nashab/jazm serta tidak bertemu akhirannya dengan sesuatu), seperti contoh يَصْنَعُ.",
+      "explanation": "Melengkapi empat kelompok Mu'rab bil Harakat: (3) Jamak Mu'annats Salim (مُسْلِمَاتٌ), dan (4) Fi'il Mudhari' yang tidak bertemu nun taukid, nun niswah, alif tatsniyah, wawu jama'ah, atau ya' mukhathabah."
+    },
+    {
+      "chapter_id": 7,
+      "chapter_title": "فَصْلٌ فِي الْمُعْرَبَاتِ (Fashl al-Mu'rabat)",
+      "verse_number": 52,
+      "shadr": "فَكُلُّهَا تُرْفَعُ بِالضَّمِّ وَمَا",
+      "ajuz": "نُصِبَ مِنْهَا فَبِفَتْحٍ عُلِمَا",
+      "translation": "Maka keempat macam kalimat tersebut semuanya dirafa'kan dengan harakat dhammah, dan kalimat yang dinashabkan darinya ditandai dengan harakat fathah sebagaimana telah diketahui,",
+      "explanation": "Hukum asal keempat kelompok Mu'rab bil Harakat adalah: Rafa' dengan Dhammah, Nashab dengan Fathah, Khafadh dengan Kasrah, dan Jazm dengan Sukun—kecuali 3 pengecualian pada bait berikutnya."
+    },
+    {
+      "chapter_id": 7,
+      "chapter_title": "فَصْلٌ فِي الْمُعْرَبَاتِ (Fashl al-Mu'rabat)",
+      "verse_number": 53,
+      "shadr": "وَاخْفِضْ بِكَسْرٍ كُلَّ مَا مِنْهَا انْخَفَضْ",
+      "ajuz": "وَاجْزِمْ بِتَسْكِينٍ سِوَى مَا قَدْ عَرَضْ",
+      "translation": "Dan khafadh-kanlah dengan kasrah setiap isim yang dikhafadhkan darinya, serta jazm-kanlah fi'il mudhari'-nya dengan sukun, selain dari beberapa pengecualian yang telah datang penjelasannya.",
+      "explanation": "Isim menerima rafa', nashab, dan khafadh (tanpa jazm), sedangkan fi'il menerima rafa', nashab, dan jazm (tanpa khafadh)."
+    },
+    {
+      "chapter_id": 7,
+      "chapter_title": "فَصْلٌ فِي الْمُعْرَبَاتِ (Fashl al-Mu'rabat)",
+      "verse_number": 54,
+      "shadr": "لَكِنَّ جَمْعَ الْأُنْثَيَاتِ يُنْصَبُ",
+      "ajuz": "بِالْكَسْرِ وَالْغَيْرُ الْمُصَرَّفُ يُعْرَبُ",
+      "translation": "Akan tetapi Jamak Mu'annats Salim dinashabkan dengan harakat kasrah (sebagai pengganti fathah), dan Isim Ghairu Munsharif di-i'rab (khafadh-nya)...",
+      "explanation": "Pengecualian pertama dan kedua pada Mu'rab bil Harakat: (1) Jamak Mu'annats Salim nashab-nya dengan Kasrah, dan (2) Isim Ghairu Munsharif khafadh-nya dengan Fathah."
+    },
+    {
+      "chapter_id": 7,
+      "chapter_title": "فَصْلٌ فِي الْمُعْرَبَاتِ (Fashl al-Mu'rabat)",
+      "verse_number": 55,
+      "shadr": "بِالْفَتْحِ فِي الْخَفْضِ وَمُعْتَلٌّ جُزِمْ",
+      "ajuz": "بِحَذْفِ حَرْفِ عِلَّةٍ كَمَا عُلِمْ",
+      "translation": "...dengan harakat fathah pada keadaan khafadh-nya. Dan Fi'il Mudhari' Mu'tal Akhir dijazmkan dengan membuang huruf 'illat sebagaimana telah diketahui.",
+      "explanation": "Pengecualian ketiga pada Mu'rab bil Harakat: Fi'il Mudhari' Mu'tal Akhir jazm-nya tidak memakai sukun, melainkan membuang huruf 'illat (contoh: لَمْ يَخْشَ، لَمْ يَدْعُ، لَمْ يَرْمِ)."
+    },
+    {
+      "chapter_id": 7,
+      "chapter_title": "فَصْلٌ فِي الْمُعْرَبَاتِ (Fashl al-Mu'rabat)",
+      "verse_number": 56,
+      "shadr": "وَالْمُعْرَبَاتُ بِالْحُرُوفِ أَرْبَعُ",
+      "ajuz": "وَهْيَ الْمُثَنَّى وَذُكُورٌ تُجْمَعُ",
+      "translation": "Adapun kalimat-kalimat yang di-i'rab dengan huruf itu ada empat macam: yaitu Isim Mutsanna (Tatsniyah), dan Jamak Mudzakkar Salim,",
+      "explanation": "Bagian kedua dari pembagian Mu'rab adalah Mu'rab bil Huruf yang mencakup 4 kelompok: (1) Isim Tatsniyah/Mutsanna, (2) Jamak Mudzakkar Salim, (3) Asma'ul Khamsah, dan (4) Af'alul Khamsah."
+    },
+    {
+      "chapter_id": 7,
+      "chapter_title": "فَصْلٌ فِي الْمُعْرَبَاتِ (Fashl al-Mu'rabat)",
+      "verse_number": 57,
+      "shadr": "جَمْعًا صَحِيحًا كَالْمِثَالِ الْخَالِي",
+      "ajuz": "وَخَمْسَةُ الْأَسْمَاءِ وَالْأَفْعَالِ",
+      "translation": "Dengan jamak yang sehat/beraturan seperti contoh terdahulu (الْمُسْلِمُونَ), serta Asma'ul Khamsah (isim yang lima) dan Af'alul Khamsah (fi'il yang lima).",
+      "explanation": "Keempat kelompok Mu'rab bil Huruf (Mutsanna, Jamak Mudzakkar Salim, Asma'ul Khamsah, dan Af'alul Khamsah) menggunakan huruf (Alif, Wawu, Ya', Tsubutun Nun/Hadzfun Nun) sebagai tanda perubahan i'rab-nya."
+    }
   ],
   "irab_challenges": [
     {
@@ -704,6 +801,36 @@
     "irab_sign": "Hadzfun Nun (Membuang Nun)",
     "clue": "Asal katanya adalah يَكْتُبُونَ, namun didahului amil jazm لَمْ.",
     "full_explanation": "يَكْتُبُوا adalah Fi'il Mudhari' dari Af'alul Khamsah yang dijazmkan oleh لَمْ. Tanda jazm-nya adalah membuang huruf Nun (Hadzfun Nun)."
-  }
+  },
+  {
+      "chapter_id": 7,
+      "sentence": "يَكْتُبُ الطَّالِبَانِ الدَّرْسَ بِاجْتِهَادٍ",
+      "target_word": "الطَّالِبَانِ",
+      "word_type": "Isim Mutsanna (Mu'rab bil Huruf)",
+      "irab_state": "Rafa'",
+      "irab_sign": "Huruf Alif",
+      "clue": "Termasuk kelompok kedua dalam Fashl al-Mu'rabat (di-i'rab dengan huruf) dan berkedudukan sebagai Fa'il.",
+      "full_explanation": "الطَّالِبَانِ adalah Fa'il yang marfu'. Karena ia termasuk Isim Mutsanna (salah satu dari 4 kelompok Mu'rab bil Huruf), maka tanda rafa'-nya menggunakan huruf Alif."
+    },
+    {
+      "chapter_id": 7,
+      "sentence": "رَأَيْتُ الْمُؤْمِنَاتِ خَاشِعَاتٍ",
+      "target_word": "الْمُؤْمِنَاتِ",
+      "word_type": "Jamak Mu'annats Salim (Mu'rab bil Harakat)",
+      "irab_state": "Nashab",
+      "irab_sign": "Kasrah (Pengecualian Nashab)",
+      "clue": "Termasuk kelompok pertama (Mu'rab bil Harakat), namun keluar dari hukum asal fathah saat nashab.",
+      "full_explanation": "الْمُؤْمِنَاتِ berkedudukan sebagai Maf'ul Bih yang manshub. Dalam Fashl al-Mu'rabat, Jamak Mu'annats Salim termasuk Mu'rab bil Harakat yang dinashabkan dengan Kasrah sebagai pengganti fathah."
+    },
+    {
+      "chapter_id": 7,
+      "sentence": "أَبُوكَ رَجُلٌ صَالِحٌ",
+      "target_word": "أَبُوكَ",
+      "word_type": "Asma'ul Khamsah (Mu'rab bil Huruf)",
+      "irab_state": "Rafa'",
+      "irab_sign": "Huruf Wawu",
+      "clue": "Termasuk satu dari empat kelompok kalimat yang di-i'rab menggunakan huruf dan berkedudukan sebagai Mubtada'.",
+      "full_explanation": "أَبُوكَ adalah Mubtada' yang marfu'. Karena termasuk Asma'ul Khamsah (salah satu dari 4 kelompok Mu'rab bil Huruf), tanda rafa'-nya adalah huruf Wawu."
+    }
   ]
 }
