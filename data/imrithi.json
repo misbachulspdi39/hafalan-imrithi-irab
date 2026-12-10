@@ -58,6 +58,12 @@
       "title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
       "arabic_title": "بَابُ الْأَفْعَالِ",
       "indonesian_title": "Bab al-Af'al"
+    },
+    {
+      "id": 10,
+      "title": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ وَالْفَاعِلِ (Bab Marfu'at al-Asma' & al-Fa'il)",
+      "arabic_title": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ وَالْفَاعِلِ",
+      "indonesian_title": "Bab Marfu'at al-Asma' & al-Fa'il"
     }
   ],
   "verses": [
@@ -663,6 +669,240 @@
       "ajuz": "كَمَا تَقُولُ فِي مَحَلٍّ الْمَحَلْ",
       "translation": "Jenis kelimanya adalah isim yang dima'rifahkan dengan huruf 'Al' (Alif-Lam), sebagaimana engkau mengucapkan pada kata مَحَلٌّ (tempat umum) menjadi الْمَحَلُّ (tempat itu). (Dan jenis keenamnya adalah isim yang di-idhafah-kan kepada salah satu dari lima jenis di atas).",
       "explanation": "Melengkapi 6 jenis Isim Ma'rifah: (1) Dhamir, (2) 'Alam, (3) Isim Isyarah, (4) Isim Maushul, (5) Mu'arraf bi Al (ber-Alif Lam), dan (6) Mudhaf ila Ma'rifah (contoh: كِتَابُ زَيْدٍ)."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 68,
+      "shadr": "أَفْعَالُهُمْ ثَلَاثَةٌ فِي الْوَاقِعِ",
+      "ajuz": "مَاضٍ وَفِعْلُ الْأَمْرِ وَالْمُضَارِعِ",
+      "translation": "Kata kerja (fi'il) menurut ahli nahwu ada tiga macam dalam kenyataannya: yaitu Fi'il Madhi (kata kerja lampau), Fi'il Amr (kata kerja perintah), dan Fi'il Mudhari' (kata kerja sedang/akan datang).",
+      "explanation": "Pembagian fi'il dari segi waktu dan bentuknya ada 3: Madhi (contoh: ضَرَبَ), Amr (contoh: اِضْرِبْ), dan Mudhari' (contoh: يَضْرِبُ)."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 69,
+      "shadr": "فَالْمَاضِي مَفْتُوحُ الْأَخِيرِ إِنْ قُطِعْ",
+      "ajuz": "عَنْ مُضْمَرٍ مُحَرَّكٍ بِهِ رُفِعْ",
+      "translation": "Maka Fi'il Madhi itu difathahkan huruf akhirnya (mabni fathah) jika ia terputus dari dhamir rafa' berharakat (mutaharrik) yang bersambung dengannya,",
+      "explanation": "Hukum asal Fi'il Madhi adalah Mabni Fathah (contoh: ضَرَبَ، كَتَبَ) selama tidak bertemu dhamir rafa' mutaharrik atau wawu jama'ah."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 70,
+      "shadr": "فَإِنْ أَتَى مَعْ ذَا الضَّمِيرِ سُكِّنَا",
+      "ajuz": "وَضَمُّهُ مَعْ وَاوِ جَمْعٍ عُيِّنَا",
+      "translation": "Maka jika Fi'il Madhi datang bersama dhamir rafa' mutaharrik tersebut, ia disukunkan (mabni sukun), dan mendhammahkannya (mabni dhammah) ketika bersama wawu jama'ah telah ditetapkan.",
+      "explanation": "Tiga keadaan bina' Fi'il Madhi: (1) Mabni Fathah (ضَرَبَ), (2) Mabni Sukun jika bertemu تَ، تُ، نَا، نَ (ضَرَبْتُ، ضَرَبْنَا), dan (3) Mabni Dhammah jika bertemu Wawu Jama'ah (ضَرَبُوا)."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 71,
+      "shadr": "وَالْأَمْرُ مَبْنِيٌّ عَلَى السُّكُونِ",
+      "ajuz": "أَوْ حَذْفِ حَرْفِ عِلَّةٍ أَوْ نُونِ",
+      "translation": "Sedangkan Fi'il Amr itu dimabnikan atas sukun, atau membuang huruf 'illat, atau membuang huruf nun (sama persis seperti tanda jazm fi'il mudhari'-nya).",
+      "explanation": "Kaidah emas Fi'il Amr: 'Fi'il Amr dimabnikan sesuai dengan tanda jazm fi'il mudhari'-nya', yakni Sukun (اِضْرِبْ), Membuang Huruf 'Illat (اُدْعُ، اِرْمِ، اِخْشَ), atau Membuang Nun (اِضْرِبُوا)."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 72,
+      "shadr": "وَافْتَتَحُوا مُضَارِعًا بِوَاحِدِ",
+      "ajuz": "مِنَ الْحُرُوفِ الْأَرْبَعِ الزَّوَائِدِ",
+      "translation": "Dan para ulama mengawali Fi'il Mudhari' dengan salah satu dari empat huruf tambahan (huruf mudhara'ah),",
+      "explanation": "Setiap Fi'il Mudhari' pasti diawali oleh salah satu dari 4 huruf tambahan yang terkumpul dalam lafaz أَنَيْتُ atau نَأْتِي."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 73,
+      "shadr": "هَمْزٌ وَنُونٌ وَكَذَا يَاءٌ وَتَا",
+      "ajuz": "يَجْمَعُهَا قَوْلِي أَنَيْتُ يَا فَتَى",
+      "translation": "Yaitu Hamzah, Nun, demikian pula Ya' dan Ta', yang semuanya terkumpul dalam ucapanku 'Anaytu' (أَنَيْتُ) wahai pemuda.",
+      "explanation": "Fungsi huruf mudhara'ah: Hamzah untuk mutakallim wahdah (أَكْتُبُ), Nun untuk mutakallim ma'al ghair (نَكْتُبُ), Ya' untuk ghaib (يَكْتُبُ), dan Ta' untuk mukhathab atau ghaibah (تَكْتُبُ)."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 74,
+      "shadr": "وَحَيْثُ كَانَتْ فِي رُبَاعِيٍّ تُضَمْ",
+      "ajuz": "وَفَتْحُهَا فِيمَا سِوَاهُ مُلْتَزَمْ",
+      "translation": "Dan sekiranya huruf mudhara'ah tersebut berada pada fi'il ruba'i (yang madhi-nya 4 huruf), maka ia didhammahkan, sedangkan memfathahkannya pada selain ruba'i (3, 5, atau 6 huruf) adalah wajib.",
+      "explanation": "Contoh fi'il 4 huruf (ruba'i): أَكْرَمَ menjadi يُكْرِمُ (huruf mudhara'ah-nya dhammah). Contoh selain 4 huruf: ضَرَبَ menjadi يَضْرِبُ, اِنْطَلَقَ menjadi يَنْطَلِقُ, اِسْتَخْرَجَ menjadi يَسْتَخْرِجُ (semuanya fathah)."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 75,
+      "shadr": "وَرَفْعُهُ إِذَا تَجَرَّدَ انْحَتَمْ",
+      "ajuz": "عَنْ نَاصِبٍ وَجَازِمٍ كَتَسْتَقِمْ",
+      "translation": "Dan hukum rafa' pada Fi'il Mudhari' adalah pasti apabila ia sunyi (terbebas) dari amil nashab dan amil jazm, seperti contoh تَسْتَقِيمُ (tastaqimu).",
+      "explanation": "Fi'il Mudhari' hukum asalnya adalah Marfu' karena kosong dari amil nashab dan amil jazm ('Amil Ma'nawi Tajarrud), selama tidak bertemu nun taukid atau nun niswah."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 76,
+      "shadr": "وَبِأَنْ وَلَنْ وَإِذَنْ وَكَيْ نَصَبْ",
+      "ajuz": "وَلَامِ كَيْ لَامِ جُحُودٍ يَا أَبْ",
+      "translation": "Dan Fi'il Mudhari' dinashabkan dengan sebab masuknya أَنْ (an), لَنْ (lan), إِذَنْ (idzan), كَيْ (kay), Lam Kay (لِـ bermakna supaya), dan Lam Juhud (لِـ pengingkaran setelah مَا كَانَ atau لَمْ يَكُنْ) wahai ayah,",
+      "explanation": "Amil Nashab ada 10: empat menashabkan dengan sendirinya (أَنْ، لَنْ، إِذَنْ، كَيْ) dan enam sisanya menashabkan dengan perantaraan أَنْ yang tersimpan (mudhmarah)."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 77,
+      "shadr": "كَذَاكَ حَتَّى وَالْجَوَابُ بِالْفَا",
+      "ajuz": "وَالْوَاوِ ثُمَّ أَوْ رُزِقْتَ اللُّطْفَا",
+      "translation": "Demikian pula حَتَّى (hatta), Fa' Sababiyyah pada jawab (nafi/thalab), Wawu Ma'iyyah pada jawab, kemudian أَوْ (aw yang bermakna إِلَى atau إِلَّا)—semoga engkau dianugerahi kelembutan pemahaman.",
+      "explanation": "Melengkapi 10 Amil Nashab Fi'il Mudhari': (1) أَنْ, (2) لَنْ, (3) إِذَنْ, (4) كَيْ, (5) لَامُ كَيْ, (6) لَامُ الْجُحُودِ, (7) حَتَّى, (8) فَاءُ السَّبَبِيَّةِ, (9) وَاوُ الْمَعِيَّةِ, dan (10) أَوْ."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 78,
+      "shadr": "وَجَزْمُهُ بِـلَمْ وَلَمَّا قَدْ وَجَبْ",
+      "ajuz": "وَلَا وَلَامٍ دَلَّتَا عَلَى الطَّلَبْ",
+      "translation": "Dan hukum jazm Fi'il Mudhari' menjadi wajib dengan masuknya لَمْ (lam), لَمَّا (lamma), serta لَا (la nahiyah/do'a) dan لَامْ (lam amr/do'a) yang keduanya menunjukkan arti tuntutan (thalab),",
+      "explanation": "Amil Jazm terbagi dua: (1) yang menjazmkan 1 fi'il saja, yaitu لَمْ، لَمَّا، أَلَمْ، أَلَمَّا، لَامُ الْأَمْرِ، لَا النَّاهِيَةُ, dan (2) yang menjazmkan 2 fi'il (syarat & jawab)."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 79,
+      "shadr": "كَذَاكَ إِنْ وَمَا وَمَنْ وَإِذْمَا",
+      "ajuz": "أَيٌّ مَتَى أَيَّانَ أَيْنَ مَهْمَا",
+      "translation": "Demikian pula (yang menjazmkan dua fi'il yaitu) إِنْ (in), مَا (ma), مَنْ (man), إِذْمَا (idzma), أَيٌّ (ayyun), مَتَى (mata), أَيَّانَ (ayyana), أَيْنَ (ayna), dan مَهْمَا (mahma),",
+      "explanation": "Adawat asy-Syarth (perangkat syarat) menjazmkan dua fi'il mudhari': fi'il pertama disebut Fi'il Syarat dan fi'il kedua disebut Jawab Syarat."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 80,
+      "shadr": "وَحَيْثُمَا وَكَيْفَمَا وَأَنَّى",
+      "ajuz": "كَإِنْ يَقُمْ زَيْدٌ وَعَمْرٌو قُمْنَا",
+      "translation": "Serta حَيْثُمَا (haitsuma), كَيْفَمَا (kaifama), dan أَنَّى (anna), seperti contoh: إِنْ يَقُمْ زَيْدٌ وَعَمْرٌو قُمْنَا (Jika Zaid dan 'Amr berdiri, niscaya kami pun berdiri).",
+      "explanation": "Melengkapi 18 Amil Jazm Fi'il Mudhari' (6 menjazmkan 1 fi'il dan 12 menjazmkan 2 fi'il), ditambah إِذًا khusus dalam syair."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 81,
+      "shadr": "وَاجْزِمْ بِإِنْ وَمَا بِهَا قَدْ أُلْحِقَا",
+      "ajuz": "فِعْلَيْنِ لَفْظًا أَوْ مَحَلًّا مُطْلَقَا",
+      "translation": "Dan jazm-kanlah dengan sebab إِنْ dan perangkat syarat yang disamakan dengannya pada dua fi'il (fi'il syarat dan jawabnya), baik secara lafazh (jika mudhari') maupun secara mahal/kedudukan (jika madhi atau jumlah) secara mutlak.",
+      "explanation": "Jika fi'il syarat atau jawabnya berupa Fi'il Madhi (seperti قُمْنَا pada bait 80), maka ia tetap mabni pada bentuk madhi-nya namun bermahal jazm (Fi Mahalli Jazmin)."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 82,
+      "shadr": "وَلْيَقْتَرِنْ بِالْفَا جَوَابٌ لَوْ جُعِلْ",
+      "ajuz": "شَرْطًا لِإِنْ أَوْ غَيْرِهَا لَمْ يَنْجَعِلْ",
+      "translation": "Dan hendaklah jawab syarat disertai dengan huruf Fa' (Fa' al-Jaza') apabila jawab tersebut berupa susunan yang sekiranya dijadikan syarat bagi إِنْ atau lainnya tidak layak dijadikan syarat.",
+      "explanation": "Kaidah wajibnya Fa' pada Jawab Syarat dirangkum ulama dalam nadhom: اِسْمِيَّةٌ طَلَبِيَّةٌ وَبِجَامِدٍ * وَبِمَا وَلَنْ وَبِقَدْ وَبِالتَّنْفِيسِ."
+    },
+    {
+      "chapter_id": 9,
+      "chapter_title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "verse_number": 83,
+      "shadr": "وَتُجْزَمُ الْأَفْعَالُ بِالنَّوَاصِبِ",
+      "ajuz": "أَوْ بِالْجَوَازِمِ لَدَى الْمَطَالِبِ",
+      "translation": "(Catatan pelengkap bab): Fi'il-fi'il mudhari' itu berubah i'rab-nya dengan masuknya amil-amil nashab atau amil-amil jazm sesuai tuntutan makna kalimatnya.",
+      "explanation": "Penguasaan 10 Amil Nashab dan 18 Amil Jazm adalah kunci utama dalam membaca harakat akhir Fi'il Mudhari' pada teks Arab gundul."
+    },
+    {
+      "chapter_id": 10,
+      "chapter_title": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ وَالْفَاعِلِ (Bab Marfu'at al-Asma' & al-Fa'il)",
+      "verse_number": 84,
+      "shadr": "مَرْفُوعُ الْأَسْمَا سَبْعَةٌ نَأْتِي بِهَا",
+      "ajuz": "مَعْلُومَةَ الْأَسْمَاءِ مِنْ أَبْوَابِهَا",
+      "translation": "Isim-isim yang dirafa'kan (Marfu'at al-Asma') itu ada tujuh macam yang akan kami datangkan penjelasannya, yang telah diketahui nama-namanya dari bab-bab pembahasannya masing-masing.",
+      "explanation": "Tujuh isim yang wajib marfu' (dirafa'kan) adalah: (1) Fa'il, (2) Na'ibul Fa'il, (3) Mubtada', (4) Khabar, (5) Isim Kaana wa Akhwatuha, (6) Khabar Inna wa Akhwatuha, dan (7) Tabi' lil Marfu' (Na'at, 'Athaf, Taukid, Badal)."
+    },
+    {
+      "chapter_id": 10,
+      "chapter_title": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ وَالْفَاعِلِ (Bab Marfu'at al-Asma' & al-Fa'il)",
+      "verse_number": 85,
+      "shadr": "فَالْفَاعِلُ اسْمٌ مُطْلَقًا قَدِ ارْتَفَعْ",
+      "ajuz": "بِفِعْلِهِ وَالْفِعْلُ قَبْلَهُ وَقَعْ",
+      "translation": "Maka yang pertama adalah Fa'il (subjek/pelaku), yaitu isim yang secara mutlak dirafa'kan oleh fi'il-nya, dan fi'il tersebut terletak sebelumnya (sebelum fa'il).",
+      "explanation": "Syarat mutlak Fa'il: harus berupa isim (zhahir atau dhamir), ber-i'rab rafa', didahului oleh fi'il ma'lum (kata kerja aktif), dan tidak boleh mendahului fi'il-nya."
+    },
+    {
+      "chapter_id": 10,
+      "chapter_title": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ وَالْفَاعِلِ (Bab Marfu'at al-Asma' & al-Fa'il)",
+      "verse_number": 86,
+      "shadr": "وَوَاجِبٌ فِي الْفِعْلِ أَنْ يُجَرَّدَا",
+      "ajuz": "إِذَا لِجَمْعٍ أَوْ مُثَنًّى أُسْنِدَا",
+      "translation": "Dan wajib pada fi'il untuk disunyikan (tetap dalam bentuk tunggal/mufrad) apabila ia disandarkan kepada fa'il yang berbentuk jamak atau mutsanna (tatsniyah),",
+      "explanation": "Kaidah emas Jumlah Fi'liyyah: Fi'il di awal kalimat tetap tunggal meskipun pelaku (fa'il)-nya dua atau banyak, contoh: جَاءَ الزَّيْدَانِ dan جَاءَ الزَّيْدُونَ (bukan جَاؤُوا الزَّيْدُونَ)."
+    },
+    {
+      "chapter_id": 10,
+      "chapter_title": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ وَالْفَاعِلِ (Bab Marfu'at al-Asma' & al-Fa'il)",
+      "verse_number": 87,
+      "shadr": "فَقُلْ أَتَى الزَّيْدَانِ وَالزَّيْدُونَا",
+      "ajuz": "كَجَاءَ زَيْدٌ وَيَجِي أَخُونَا",
+      "translation": "Maka ucapkanlah: أَتَى الزَّيْدَانِ (Dua Zaid telah datang) dan أَتَى الزَّيْدُونَ (Para Zaid telah datang), sebagaimana engkau mengucapkan: جَاءَ زَيْدٌ (Zaid telah datang) dan يَجِيءُ أَخُونَا (Saudara kita sedang datang).",
+      "explanation": "Perhatikan bagaimana fi'il أَتَى tetap berbentuk mufrad baik fa'il-nya mutsanna (الزَّيْدَانِ) maupun jamak (الزَّيْدُونَ), sedangkan tanda rafa' fa'il-nya menyesuaikan jenis isimnya (Alif untuk mutsanna, Wawu untuk jamak mudzakkar salim dan asma'ul khamsah)."
+    },
+    {
+      "chapter_id": 10,
+      "chapter_title": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ وَالْفَاعِلِ (Bab Marfu'at al-Asma' & al-Fa'il)",
+      "verse_number": 88,
+      "shadr": "وَقَسَّمُوهُ ظَاهِرًا وَمُضْمَرَا",
+      "ajuz": "فَالظَّاهِرُ اللَّفْظُ الَّذِي قَدْ ذُكِرَا",
+      "translation": "Dan para ulama membagi Fa'il menjadi dua macam: Fa'il Isim Zhahir (tampak) dan Fa'il Isim Mudhmar (kata ganti/dhamir). Maka Fa'il Zhahir adalah lafaz yang telah disebutkan contohnya di atas (seperti زَيْدٌ dan أَخُونَا),",
+      "explanation": "Pembagian Fa'il: (1) Isim Zhahir (nama benda/orang yang disebutkan langsung), dan (2) Isim Mudhmar (dhamir yang tersambung atau tersembunyi pada fi'il, berjumlah 12 bentuk)."
+    },
+    {
+      "chapter_id": 10,
+      "chapter_title": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ وَالْفَاعِلِ (Bab Marfu'at al-Asma' & al-Fa'il)",
+      "verse_number": 89,
+      "shadr": "وَالْمُضْمَرُ اثْنَا عَشَرَ نَوْعًا قِسْمَا",
+      "ajuz": "كَقُمْتُ قُمْنَا قُمْتَ قُمْتِ قُمْتُمَا",
+      "translation": "Sedangkan Fa'il Isim Mudhmar (dhamir) terbagi menjadi dua belas macam bagian, seperti contoh: قُمْتُ (aku berdiri), قُمْنَا (kami berdiri), قُمْتَ (engkau lk. berdiri), قُمْتِ (engkau pr. berdiri), قُمْتُمَا (kalian berdua berdiri),",
+      "explanation": "Lima bentuk pertama Fa'il Dhamir: 2 untuk mutakallim (تُ، نَا) dan 3 untuk mukhathab tunggal/ganda (تَ، تِ، تُمَا)."
+    },
+    {
+      "chapter_id": 10,
+      "chapter_title": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ وَالْفَاعِلِ (Bab Marfu'at al-Asma' & al-Fa'il)",
+      "verse_number": 90,
+      "shadr": "قُمْتُمْ وَقُمْتُنَّ وَقَامَ قَامَتَا",
+      "ajuz": "وَقَامَتَا وَقَامُوا وَقُمْنَ يَا فَتَى",
+      "translation": "قُمْتُمْ (kalian lk. berdiri), قُمْتُنَّ (kalian pr. berdiri), قَامَ (dia lk. berdiri — dhamir mustatir هُوَ), قَامَتْ (dia pr. berdiri — dhamir mustatir هِيَ), قَامَا / قَامَتَا (mereka berdua lk./pr. berdiri), قَامُوا (mereka lk. berdiri), dan قُمْنَ (mereka pr. berdiri) wahai pemuda.",
+      "explanation": "Tujuh bentuk berikutnya melengkapi 12 Fa'il Dhamir: 2 untuk mukhathab jamak (تُمْ، تُنَّ) dan 5 untuk ghaib (mustatir هُوَ, mustatir هِيَ, alif itsnain, wawu jama'ah, dan nun niswah)."
+    },
+    {
+      "chapter_id": 10,
+      "chapter_title": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ وَالْفَاعِلِ (Bab Marfu'at al-Asma' & al-Fa'il)",
+      "verse_number": 91,
+      "shadr": "وَهٰذِهِ ضَمَائِرٌ مُتَّصِلَهْ",
+      "ajuz": "وَمِثْلُهَا الضَّمَائِرُ الْمُنْفَصِلَهْ",
+      "translation": "Dan contoh-contoh di atas adalah dhamir-dhamir muttashil (yang bersambung dengan fi'il), dan semisal dengannya pula terdapat 12 dhamir munfashil (yang terpisah),",
+      "explanation": "Setiap dhamir muttashil rafa' memiliki padanan dhamir munfashil rafa' yang jumlahnya juga 12 (أَنَا، نَحْنُ، أَنْتَ، أَنْتِ، أَنْتُمَا، أَنْتُمْ، أَنْتُنَّ، هُوَ، هِيَ، هُمَا، هُمْ، هُنَّ)."
+    },
+    {
+      "chapter_id": 10,
+      "chapter_title": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ وَالْفَاعِلِ (Bab Marfu'at al-Asma' & al-Fa'il)",
+      "verse_number": 92,
+      "shadr": "نَحْوُ أَنَا وَأَنْتَ وَهْوَ وَالْفُرُوعْ",
+      "ajuz": "مِنْهَا وَبِالْقِيَاسِ يَعْرِفُ الْجُمُوعْ",
+      "translation": "Seperti contoh: أَنَا (saya), أَنْتَ (engkau), dan هُوَ (dia) beserta cabang-cabangnya (untuk ganda dan jamak), dan dengan mengqiyaskan (membandingkan) pada tashrifnya seseorang akan mengetahui seluruh bentuknya.",
+      "explanation": "Dhamir munfashil dapat menjadi Fa'il apabila didahului huruf istitsna' seperti إِلَّا, contoh: مَا قَامَ إِلَّا أَنَا (Tidak ada yang berdiri kecuali saya)."
+    },
+    {
+      "chapter_id": 10,
+      "chapter_title": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ وَالْفَاعِلِ (Bab Marfu'at al-Asma' & al-Fa'il)",
+      "verse_number": 93,
+      "shadr": "وَتَاءُ تَأْنِيثٍ تَلِي الْمَاضِي إِذَا",
+      "ajuz": "كَانَ لِأُنْثَى كَأَبَتْ هِنْدُ الْأَذَى",
+      "translation": "Dan huruf Ta' Ta'nits yang disukunkan (تْ) mengiringi akhir Fi'il Madhi apabila fa'il-nya adalah perempuan (mu'annats), seperti contoh: أَبَتْ هِنْدُ الْأَذَى (Hindun menolak gangguan).",
+      "explanation": "Jika Fa'il berupa mu'annats, maka Fi'il Madhi wajib diberi Ta' Ta'nits sukun di akhirnya (أَبَتْ), sedangkan Fi'il Mudhari' diawali huruf Ta' Mudhara'ah (تَأْبَى هِنْدُ)."
     }
   ],
   "irab_challenges": [
@@ -961,6 +1201,86 @@
       "irab_sign": "Dhammah Zhahirah",
       "clue": "Menunjukkan makna umum (seorang siswa) dan bisa menerima masuknya Alif-Lam (الطَّالِبُ).",
       "full_explanation": "طَالِبٌ adalah Isim Nakirah yang berkedudukan sebagai Khabar dari Mubtada' هٰذَا, sehingga hukumnya marfu' dengan tanda Dhammah."
+    },
+    {
+      "chapter_id": 9,
+      "sentence": "اِجْتَهِدْ فِي طَلَبِ الْعِلْمِ تَنْجَحْ",
+      "target_word": "اِجْتَهِدْ",
+      "word_type": "Fi'il Amr",
+      "irab_state": "Mabni",
+      "irab_sign": "Mabni Sukun",
+      "clue": "Kata kerja perintah yang huruf akhirnya shahih (huruf Dal) dan tidak bersambung dengan dhamir jama'ah/tatsniyah.",
+      "full_explanation": "اِجْتَهِدْ adalah Fi'il Amr yang dimabnikan atas Sukun karena mudhari'-nya (يَجْتَهِدُ) dijazmkan dengan sukun."
+    },
+    {
+      "chapter_id": 9,
+      "sentence": "الطُّلَّابُ كَتَبُوا الدُّرُوسَ فِي الْفَصْلِ",
+      "target_word": "كَتَبُوا",
+      "word_type": "Fi'il Madhi",
+      "irab_state": "Mabni",
+      "irab_sign": "Mabni Dhammah",
+      "clue": "Kata kerja lampau yang bersambung secara langsung dengan Wawu Jama'ah.",
+      "full_explanation": "كَتَبُوا adalah Fi'il Madhi yang dimabnikan atas Dhammah karena bertemu dengan Wawu Jama'ah (sesuai kaidah bait 70)."
+    },
+    {
+      "chapter_id": 9,
+      "sentence": "إِنْ تَجْتَهِدْ فِي دُرُوسِكَ تَنْجَحْ",
+      "target_word": "تَنْجَحْ",
+      "word_type": "Fi'il Mudhari' (Jawab Syarat)",
+      "irab_state": "Jazm",
+      "irab_sign": "Sukun",
+      "clue": "Menjadi akibat/jawaban dari perangkat syarat إِنْ yang menjazmkan dua fi'il mudhari'.",
+      "full_explanation": "تَنْجَحْ adalah Fi'il Mudhari' yang berkedudukan sebagai Jawab Syarat dari إِنْ, sehingga hukumnya majzum dengan tanda Sukun."
+    },
+    {
+      "chapter_id": 9,
+      "sentence": "جِئْتُ إِلَى الْمَعْهَدِ لِأَتَعَلَّمَ النَّحْوَ",
+      "target_word": "لِأَتَعَلَّمَ",
+      "word_type": "Fi'il Mudhari'",
+      "irab_state": "Nashab",
+      "irab_sign": "Fathah Zhahirah",
+      "clue": "Didahului oleh Lam Kay (لِـ) yang bermakna 'supaya/agar'.",
+      "full_explanation": "أَتَعَلَّمَ adalah Fi'il Mudhari' yang dinashabkan oleh أَنْ mudhmarah setelah Lam Kay (لِـ), dengan tanda nashab Fathah Zhahirah."
+    },
+    {
+      "chapter_id": 10,
+      "sentence": "حَضَرَ الْمُعَلِّمُونَ إِلَى الْمَدْرَسَةِ مُبَكِّرِينَ",
+      "target_word": "الْمُعَلِّمُونَ",
+      "word_type": "Fa'il (Isim Zhahir - Jamak Mudzakkar Salim)",
+      "irab_state": "Rafa'",
+      "irab_sign": "Huruf Wawu",
+      "clue": "Menjadi pelaku dari fi'il حَضَرَ dan menunjukkan makna jamak laki-laki beraturan.",
+      "full_explanation": "الْمُعَلِّمُونَ berkedudukan sebagai Fa'il dari حَضَرَ sehingga hukumnya marfu'. Karena termasuk Jamak Mudzakkar Salim, tanda rafa'-nya adalah huruf Wawu."
+    },
+    {
+      "chapter_id": 10,
+      "sentence": "فَهِمْتُ الدَّرْسَ جَيِّدًا",
+      "target_word": "فَهِمْتُ",
+      "word_type": "Fa'il (Dhamir Muttashil - تـُ)",
+      "irab_state": "Rafa' (Mahal Rafa')",
+      "irab_sign": "Dhamir Mutakallim (تُ) Mabni Dhammah",
+      "clue": "Perhatikan huruf Ta' berharakat dhammah (تُ) di akhir fi'il madhi فَهِمَ yang bermakna 'saya'.",
+      "full_explanation": "Huruf Ta' (تُ) pada فَهِمْتُ adalah Dhamir Muttashil yang dimabnikan atas dhammah, berkedudukan pada mahal rafa' (Fi Mahalli Raf'in) sebagai Fa'il."
+    },
+    {
+      "chapter_id": 10,
+      "sentence": "قَرَأَتْ فَاطِمَةُ الْقُرْآنَ الْكَرِيمَ",
+      "target_word": "فَاطِمَةُ",
+      "word_type": "Fa'il (Isim Zhahir Mu'annats)",
+      "irab_state": "Rafa'",
+      "irab_sign": "Dhammah Zhahirah",
+      "clue": "Pelaku perbuatan membaca yang berjenis kelamin perempuan sehingga fi'il-nya diberi Ta' Ta'nits sukun (قَرَأَتْ).",
+      "full_explanation": "فَاطِمَةُ berkedudukan sebagai Fa'il yang marfu' dengan tanda Dhammah Zhahirah, dan karena ia mu'annats, fi'il madhi sebelumnya wajib diberi Ta' Ta'nits sukun."
+    },
+    {
+      "chapter_id": 10,
+      "sentence": "جَاءَ أَخُوكَ مِنَ السَّفَرِ",
+      "target_word": "أَخُوكَ",
+      "word_type": "Fa'il (Isim Zhahir - Asma'ul Khamsah)",
+      "irab_state": "Rafa'",
+      "irab_sign": "Huruf Wawu",
+      "clue": "Menjadi pelaku kedatangan setelah fi'il جَاءَ dan termasuk salah satu dari Asma'ul Khamsah.",
+      "full_explanation": "أَخُوكَ adalah Fa'il dari جَاءَ yang hukumnya marfu'. Karena termasuk Asma'ul Khamsah, tanda rafa'-nya adalah huruf Wawu."
     }
   ]
 }
