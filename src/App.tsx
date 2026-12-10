@@ -49,37 +49,45 @@ export default function App() {
           totalVersesCount={dataset.verses.length}
         />
 
-        <main className="flex-1 px-4 pt-4 pb-24">
-          {activeTab === 'hafalan' && (
-            <HafalanTab
-              verses={filteredVerses}
-              currentChapter={currentChapter}
-              memorizedVerses={progress.memorizedVerses}
-              onToggleMemorized={toggleMemorized}
-            />
-          )}
+        <main className="flex-1 px-4 pt-4 pb-24 flex flex-col">
+          <div className="flex-1">
+            {activeTab === 'hafalan' && (
+              <HafalanTab
+                verses={filteredVerses}
+                currentChapter={currentChapter}
+                memorizedVerses={progress.memorizedVerses}
+                onToggleMemorized={toggleMemorized}
+              />
+            )}
 
-          {activeTab === 'game' && (
-            <GameTab
-              verses={filteredVerses}
-              allVerses={dataset.verses}
-              selectedChapterId={selectedChapterId}
-              gameScore={progress.gameScore}
-              gameStreak={progress.gameStreak}
-              onRecordAnswer={recordGameAnswer}
-            />
-          )}
+            {activeTab === 'game' && (
+              <GameTab
+                verses={filteredVerses}
+                allVerses={dataset.verses}
+                selectedChapterId={selectedChapterId}
+                gameScore={progress.gameScore}
+                gameStreak={progress.gameStreak}
+                onRecordAnswer={recordGameAnswer}
+              />
+            )}
 
-          {activeTab === 'irab' && (
-            <IrabTab
-              allChallenges={dataset.irab_challenges}
-              selectedChapterId={selectedChapterId}
-              onSelectChapter={setSelectedChapterId}
-              irabScore={progress.irabScore}
-              completedIds={progress.irabCompletedIds}
-              onRecordCompletion={recordIrabCompletion}
-            />
-          )}
+            {activeTab === 'irab' && (
+              <IrabTab
+                allChallenges={dataset.irab_challenges}
+                selectedChapterId={selectedChapterId}
+                onSelectChapter={setSelectedChapterId}
+                irabScore={progress.irabScore}
+                completedIds={progress.irabCompletedIds}
+                onRecordCompletion={recordIrabCompletion}
+              />
+            )}
+          </div>
+
+          <footer className="mt-10 pt-5 border-t border-slate-200/80 text-center">
+            <p className="text-xs font-medium text-emerald-800/80 tracking-wide">
+              Dibuat penuh cinta oleh Ayahnya Reinaya
+            </p>
+          </footer>
         </main>
 
         <BottomNav activeTab={activeTab} onChangeTab={setActiveTab} />
