@@ -64,6 +64,12 @@
       "title": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ وَالْفَاعِلِ (Bab Marfu'at al-Asma' & al-Fa'il)",
       "arabic_title": "بَابُ مَرْفُوعَاتِ الْأَسْمَاءِ وَالْفَاعِلِ",
       "indonesian_title": "Bab Marfu'at al-Asma' & al-Fa'il"
+    },
+    {
+      "id": 11,
+      "title": "بَابُ النَّائِبِ عَنِ الْفَاعِلِ (Bab an-Na'ib 'anil Fa'il)",
+      "arabic_title": "بَابُ النَّائِبِ عَنِ الْفَاعِلِ",
+      "indonesian_title": "Bab an-Na'ib 'anil Fa'il"
     }
   ],
   "verses": [
@@ -903,6 +909,60 @@
       "ajuz": "كَانَ لِأُنْثَى كَأَبَتْ هِنْدُ الْأَذَى",
       "translation": "Dan huruf Ta' Ta'nits yang disukunkan (تْ) mengiringi akhir Fi'il Madhi apabila fa'il-nya adalah perempuan (mu'annats), seperti contoh: أَبَتْ هِنْدُ الْأَذَى (Hindun menolak gangguan).",
       "explanation": "Jika Fa'il berupa mu'annats, maka Fi'il Madhi wajib diberi Ta' Ta'nits sukun di akhirnya (أَبَتْ), sedangkan Fi'il Mudhari' diawali huruf Ta' Mudhara'ah (تَأْبَى هِنْدُ)."
+    },
+    {
+      "chapter_id": 11,
+      "chapter_title": "بَابُ النَّائِبِ عَنِ الْفَاعِلِ (Bab an-Na'ib 'anil Fa'il)",
+      "verse_number": 94,
+      "shadr": "أَقِمْ مَقَامَ الْفَاعِلِ الَّذِي حُذِفْ",
+      "ajuz": "مَفْعُولَهُ فِي كُلِّ مَا لَهُ عُرِفْ",
+      "translation": "Tempatkanlah pada posisi Fa'il yang dibuang akan Maf'ul Bih (objek)-nya dalam seluruh hukum yang telah diketahui berlaku bagi Fa'il,",
+      "explanation": "Apabila pelaku (Fa'il) tidak disebutkan dalam kalimat (kalimat pasif), maka objek (Maf'ul Bih) maju menggantikan posisi Fa'il dan mengambil seluruh hukum Fa'il (wajib marfu', terletak setelah fi'il, dan fi'il-nya disesuaikan bentuk mu'annats-nya)."
+    },
+    {
+      "chapter_id": 11,
+      "chapter_title": "بَابُ النَّائِبِ عَنِ الْفَاعِلِ (Bab an-Na'ib 'anil Fa'il)",
+      "verse_number": 95,
+      "shadr": "أَوْ مَصْدَرًا أَوْ ظَرْفًا أَوْ مَجْرُورَا",
+      "ajuz": "إِنْ لَمْ تَجِدْ مَفْعُولَهُ الْمَذْكُورَا",
+      "translation": "Atau jadikanlah Mashdar, atau Zharaf (keterangan waktu/tempat), atau Jar-Majrur sebagai pengganti Fa'il jika engkau tidak mendapati Maf'ul Bih yang disebutkan (pada fi'il lazim/intransitif).",
+      "explanation": "Urutan yang berhak menjadi Na'ibul Fa'il: (1) Maf'ul Bih jika ada (contoh: ضُرِبَ زَيْدٌ), dan jika tidak ada maf'ul bih maka boleh (2) Jar-Majrur (سِيرَ بِزَيْدٍ), (3) Zharaf (صِيمَ رَمَضَانُ), atau (4) Mashdar (جُلِسَ جُلُوسٌ حَسَنٌ)."
+    },
+    {
+      "chapter_id": 11,
+      "chapter_title": "بَابُ النَّائِبِ عَنِ الْفَاعِلِ (Bab an-Na'ib 'anil Fa'il)",
+      "verse_number": 96,
+      "shadr": "وَأَوَّلُ الْفِعْلِ الَّذِي هُنَا يُضَمْ",
+      "ajuz": "وَكَسْرُ مَا قَبْلَ الْأَخِيرِ مُلْتَزَمْ",
+      "translation": "Dan huruf pertama dari fi'il yang berada pada bab ini (Fi'il Mabni Majhul) wajib didhammahkan, serta mengkasrahkan huruf sebelum akhir adalah suatu keharusan,",
+      "explanation": "Rumus umum membentuk Fi'il Majhul (kata kerja pasif): huruf pertamanya didhammahkan. Kemudian untuk Fi'il Madhi, huruf sebelum akhirnya dikasrahkan (contoh: كَتَبَ menjadi كُتِبَ)."
+    },
+    {
+      "chapter_id": 11,
+      "chapter_title": "بَابُ النَّائِبِ عَنِ الْفَاعِلِ (Bab an-Na'ib 'anil Fa'il)",
+      "verse_number": 97,
+      "shadr": "فِي كُلِّ مَاضٍ وَهْوَ فِي الْمُضَارِعِ",
+      "ajuz": "مُنْفَتِحٌ كَيُدَّعَى وَكَادُّعِي",
+      "translation": "Pada setiap Fi'il Madhi; sedangkan huruf sebelum akhir pada Fi'il Mudhari' adalah difathahkan, seperti contoh يُدَّعَى (fi'il mudhari' majhul) dan اُدُّعِيَ (fi'il madhi majhul).",
+      "explanation": "Perbedaan kunci Majhul Madhi vs Mudhari': Fi'il Madhi (ضُمَّ أَوَّلُهُ وَكُسِرَ مَا قَبْلَ آخِرِهِ: ضُرِبَ), sedangkan Fi'il Mudhari' (ضُمَّ أَوَّلُهُ وَفُتِحَ مَا قَبْلَ آخِرِهِ: يُضْرَبُ)."
+    },
+    {
+      "chapter_id": 11,
+      "chapter_title": "بَابُ النَّائِبِ عَنِ الْفَاعِلِ (Bab an-Na'ib 'anil Fa'il)",
+      "verse_number": 98,
+      "shadr": "وَأَوَّلُ الْفِعْلِ الَّذِي كَبَاعَا",
+      "ajuz": "مُنْكَسِرٌ وَهْوَ الَّذِي قَدْ شَاعَا",
+      "translation": "Dan huruf pertama dari Fi'il Madhi (Tsulatsi Mu'tal 'Ain / Ajwaf) yang semisal lafaz بَاعَ (dan قَالَ) adalah dikasrahkan (menjadi بِيعَ dan قِيلَ), dan bacaan inilah yang masyhur di kalangan ahli bahasa.",
+      "explanation": "Khusus Fi'il Madhi 3 huruf yang huruf tengahnya Alif (Ajwaf) seperti قَالَ dan بَاعَ, ketika diubah menjadi Majhul maka Alif berubah menjadi Ya' dan huruf pertamanya dikasrahkan: قِيلَ (dikatakan) dan بِيعَ (dijual)."
+    },
+    {
+      "chapter_id": 11,
+      "chapter_title": "بَابُ النَّائِبِ عَنِ الْفَاعِلِ (Bab an-Na'ib 'anil Fa'il)",
+      "verse_number": 99,
+      "shadr": "وَذَاكَ إِمَّا مُضْمَرٌ أَوْ مُظْهَرُ",
+      "ajuz": "ثَانِيهِمَا كَيُكْرَمُ الْمُبَشِّرُ",
+      "translation": "Dan Na'ibul Fa'il itu adakalanya berupa Isim Mudhmar (Dhamir) atau Isim Muzhhar (Zhahir); contoh yang kedua (Isim Zhahir) adalah seperti kalimat يُكْرَمُ الْمُبَشِّرُ (Pembawa kabar gembira itu dimuliakan).",
+      "explanation": "Sebagaimana Fa'il, Na'ibul Fa'il juga terbagi dua: (1) Isim Zhahir seperti يُكْرَمُ الْمُبَشِّرُ, dan (2) Isim Dhamir sebanyak 12 bentuk seperti ضُرِبْتُ، ضُرِبْنَا، ضُرِبَ، ضُرِبُوا."
     }
   ],
   "irab_challenges": [
@@ -1281,6 +1341,36 @@
       "irab_sign": "Huruf Wawu",
       "clue": "Menjadi pelaku kedatangan setelah fi'il جَاءَ dan termasuk salah satu dari Asma'ul Khamsah.",
       "full_explanation": "أَخُوكَ adalah Fa'il dari جَاءَ yang hukumnya marfu'. Karena termasuk Asma'ul Khamsah, tanda rafa'-nya adalah huruf Wawu."
+    },
+    {
+      "chapter_id": 11,
+      "sentence": "كُتِبَ الدَّرْسُ عَلَى السَّبُّورَةِ",
+      "target_word": "الدَّرْسُ",
+      "word_type": "Na'ibul Fa'il (Isim Zhahir)",
+      "irab_state": "Rafa'",
+      "irab_sign": "Dhammah Zhahirah",
+      "clue": "Asalnya merupakan objek (Maf'ul Bih), lalu maju menggantikan posisi Fa'il setelah fi'il كَتَبَ diubah menjadi bentuk pasif (كُتِبَ).",
+      "full_explanation": "الدَّرْسُ berkedudukan sebagai Na'ibul Fa'il (pengganti subjek) dari fi'il majhul كُتِبَ, sehingga hukumnya marfu' dengan tanda Dhammah Zhahirah."
+    },
+    {
+      "chapter_id": 11,
+      "sentence": "يُكْرَمُ الْمُجْتَهِدُونَ فِي الْمَعْهَدِ",
+      "target_word": "الْمُجْتَهِدُونَ",
+      "word_type": "Na'ibul Fa'il (Jamak Mudzakkar Salim)",
+      "irab_state": "Rafa'",
+      "irab_sign": "Huruf Wawu",
+      "clue": "Terletak setelah fi'il mudhari' majhul يُكْرَمُ (huruf pertama dhammah, sebelum akhir fathah) dan berbentuk jamak laki-laki beraturan.",
+      "full_explanation": "الْمُجْتَهِدُونَ adalah Na'ibul Fa'il yang marfu'. Karena termasuk Jamak Mudzakkar Salim, tanda rafa'-nya adalah huruf Wawu."
+    },
+    {
+      "chapter_id": 11,
+      "sentence": "قِيلَ الْحَقُّ أَمَامَ الْقَاضِي",
+      "target_word": "الْحَقُّ",
+      "word_type": "Na'ibul Fa'il (Isim Zhahir)",
+      "irab_state": "Rafa'",
+      "irab_sign": "Dhammah Zhahirah",
+      "clue": "Terletak setelah fi'il madhi ajwaf majhul قِيلَ (asalnya قَالَ).",
+      "full_explanation": "الْحَقُّ berkedudukan sebagai Na'ibul Fa'il dari fi'il majhul قِيلَ (yang huruf pertamanya dikasrahkan sesuai kaidah bait 98), sehingga hukumnya marfu' dengan tanda Dhammah."
     }
   ]
 }
