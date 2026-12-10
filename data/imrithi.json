@@ -47,6 +47,17 @@
       "title": "فَصْلٌ فِي الْمُعْرَبَاتِ (Fashl al-Mu'rabat)",
       "arabic_title": "فَصْلٌ فِي الْمُعْرَبَاتِ",
       "indonesian_title": "Fashl al-Mu'rabat"
+    }, {
+      "id": 8,
+      "title": "بَابُ النَّكِرَةِ وَالْمَعْرِفَةِ (Bab an-Nakirah wa al-Ma'rifah)",
+      "arabic_title": "بَابُ النَّكِرَةِ وَالْمَعْرِفَةِ",
+      "indonesian_title": "Bab an-Nakirah wa al-Ma'rifah"
+    },
+    {
+      "id": 9,
+      "title": "بَابُ الْأَفْعَالِ (Bab al-Af'al)",
+      "arabic_title": "بَابُ الْأَفْعَالِ",
+      "indonesian_title": "Bab al-Af'al"
     }
   ],
   "verses": [
@@ -563,6 +574,95 @@
       "ajuz": "وَخَمْسَةُ الْأَسْمَاءِ وَالْأَفْعَالِ",
       "translation": "Dengan jamak yang sehat/beraturan seperti contoh terdahulu (الْمُسْلِمُونَ), serta Asma'ul Khamsah (isim yang lima) dan Af'alul Khamsah (fi'il yang lima).",
       "explanation": "Keempat kelompok Mu'rab bil Huruf (Mutsanna, Jamak Mudzakkar Salim, Asma'ul Khamsah, dan Af'alul Khamsah) menggunakan huruf (Alif, Wawu, Ya', Tsubutun Nun/Hadzfun Nun) sebagai tanda perubahan i'rab-nya."
+    }, {
+      "chapter_id": 8,
+      "chapter_title": "بَابُ النَّكِرَةِ وَالْمَعْرِفَةِ (Bab an-Nakirah wa al-Ma'rifah)",
+      "verse_number": 58,
+      "shadr": "وَإِنْ تُرِدْ تَعْرِيفَ الِاسْمِ النَّكِرَهْ",
+      "ajuz": "فَهْوَ الَّذِي يَقْبَلُ أَلْ مُؤَثِّرَهْ",
+      "translation": "Dan jika engkau menghendaki definisi isim nakirah (kata benda umum), maka ia adalah setiap isim yang dapat menerima masuknya 'Al' yang memberi bekas (membuatnya menjadi ma'rifah/khusus).",
+      "explanation": "Ciri praktis Isim Nakirah adalah bisa dimasuki ال (Alif-Lam) dan berubah maknanya dari umum menjadi khusus, contoh: رَجُلٌ (seorang laki-laki) menjadi الرَّجُلُ (laki-laki itu)."
+    },
+    {
+      "chapter_id": 8,
+      "chapter_title": "بَابُ النَّكِرَةِ وَالْمَعْرِفَةِ (Bab an-Nakirah wa al-Ma'rifah)",
+      "verse_number": 59,
+      "shadr": "وَغَيْرُهُ مَعَارِفٌ وَتُحْصَرُ",
+      "ajuz": "فِي سِتَّةٍ فَالْأَوَّلُ اسْمٌ مُضْمَرُ",
+      "translation": "Sedangkan selain isim nakirah adalah isim-isim ma'rifah (kata benda khusus), yang terbatas dalam enam macam: maka yang pertama adalah Isim Mudhmar (Kata Ganti / Dhamir),",
+      "explanation": "Isim Ma'rifah terbagi menjadi 6 jenis, dan yang paling ma'rifah (setelah Lafzhul Jalalah) adalah Isim Dhamir (seperti أَنَا، أَنْتَ، هُوَ)."
+    },
+    {
+      "chapter_id": 8,
+      "chapter_title": "بَابُ النَّكِرَةِ وَالْمَعْرِفَةِ (Bab an-Nakirah wa al-Ma'rifah)",
+      "verse_number": 60,
+      "shadr": "يُكْنَى بِهِ عَنْ ظَاهِرٍ فَيَنْتَمِي",
+      "ajuz": "لِلْغَيْبِ وَالْحُضُورِ وَالتَّكَلُّمِ",
+      "translation": "Yaitu kata ganti yang dipakai untuk menggantikan isim zhahir (nama jelas), maka ia tergolong ke dalam kata ganti orang ketiga (ghaib), orang kedua (hadhir/mukhathab), dan orang pertama (mutakallim).",
+      "explanation": "Tiga kategori Dhamir: (1) Mutakallim / pembicara (أَنَا، نَحْنُ), (2) Mukhathab / lawan bicara (أَنْتَ، أَنْتِ، أَنْتُمْ), dan (3) Ghaib / yang dibicarakan (هُوَ، هِيَ، هُمْ)."
+    },
+    {
+      "chapter_id": 8,
+      "chapter_title": "بَابُ النَّكِرَةِ وَالْمَعْرِفَةِ (Bab an-Nakirah wa al-Ma'rifah)",
+      "verse_number": 61,
+      "shadr": "وَقَسَّمُوهُ ثَانِيًا لِمُتَّصِلْ",
+      "ajuz": "مُسْتَتِرٍ أَوْ بَارِزٍ أَوْ مُنْفَصِلْ",
+      "translation": "Dan para ulama membaginya lagi secara kedua menjadi Dhamir Muttashil (bersambung) yang adakalanya Mustatir (tersembunyi) atau Bariz (tampak), dan Dhamir Munfashil (terpisah).",
+      "explanation": "Dhamir terbagi menjadi Muttashil (bersambung dengan kata lain, seperti كَ pada كِتَابُكَ atau tersembunyi seperti pada اِضْرِبْ) dan Munfashil (berdiri sendiri, seperti هُوَ، إِيَّاكَ)."
+    },
+    {
+      "chapter_id": 8,
+      "chapter_title": "بَابُ النَّكِرَةِ وَالْمَعْرِفَةِ (Bab an-Nakirah wa al-Ma'rifah)",
+      "verse_number": 62,
+      "shadr": "ثَانِي الْمَعَارِفِ الشَّهِيرُ بِالْعَلَمْ",
+      "ajuz": "كَجَعْفَرٍ وَمَكَّةٍ وَكَالْحَرَمْ",
+      "translation": "Jenis kedua dari isim-isim ma'rifah adalah yang masyhur dengan sebutan Isim 'Alam (Nama Diri), seperti Ja'far (nama orang), Makkah (nama kota), dan seperti Al-Haram,",
+      "explanation": "Isim 'Alam adalah kata benda yang menunjukkan nama spesifik tanpa perlu tambahan kata lain, baik nama manusia, tempat, maupun julukan."
+    },
+    {
+      "chapter_id": 8,
+      "chapter_title": "بَابُ النَّكِرَةِ وَالْمَعْرِفَةِ (Bab an-Nakirah wa al-Ma'rifah)",
+      "verse_number": 63,
+      "shadr": "وَأُمِّ عَمْرٍو وَأَبِي سَعِيدِ",
+      "ajuz": "وَنَحْوِ كَهْفِ الظُّلْمِ وَالرَّشِيدِ",
+      "translation": "Dan seperti Ummu 'Amr serta Abu Sa'id (nama kunyah), dan seperti contoh Kahfuzh-Zhulmi (Gua Kezaliman) serta Ar-Rasyid (gelar/laqab).",
+      "explanation": "Isim 'Alam mencakup 3 bentuk: (1) Isim/Nama asli (جَعْفَرٌ), (2) Kunyah yang diawali أَبٌ atau أُمٌّ (أَبُو سَعِيدٍ), dan (3) Laqab / gelar pujian atau celaan (الرَّشِيدُ)."
+    },
+    {
+      "chapter_id": 8,
+      "chapter_title": "بَابُ النَّكِرَةِ وَالْمَعْرِفَةِ (Bab an-Nakirah wa al-Ma'rifah)",
+      "verse_number": 64,
+      "shadr": "فَمَا أَتَى مِنْهُ بِأُمٍّ أَوْ بِأَبْ",
+      "ajuz": "فَكُنْيَةٌ وَغَيْرُهُ اسْمٌ أَوْ لَقَبْ",
+      "translation": "Maka setiap nama 'alam yang datang dengan diawali kata 'Umm' (ibu) atau 'Ab' (ayah) dinamakan Kunyah, sedangkan selainnya adalah Isim (nama asli) atau Laqab (gelar).",
+      "explanation": "Kaidah pembeda jenis 'Alam: jika berawalan أَبٌ/أُمٌّ disebut Kunyah; jika mengandung makna pujian atau celaan disebut Laqab; jika bukan keduanya disebut Isim."
+    },
+    {
+      "chapter_id": 8,
+      "chapter_title": "بَابُ النَّكِرَةِ وَالْمَعْرِفَةِ (Bab an-Nakirah wa al-Ma'rifah)",
+      "verse_number": 65,
+      "shadr": "فَمَا بِمَدْحٍ أَوْ بِذَمٍّ مُشْعِرُ",
+      "ajuz": "فَلَقَبٌ وَالِاسْمُ مَا لَا يُشْعِرُ",
+      "translation": "Maka nama yang memberi isyarat dengan pujian (seperti Zainal 'Abidin) atau celaan (seperti Anfun-Naqah) disebut Laqab, sedangkan Isim adalah nama yang tidak memberi isyarat pujian maupun celaan (seperti Zaid).",
+      "explanation": "Urutan penggabungan nama dalam kaidah Nahwu: Isim didahulukan baru kemudian Laqab (contoh: زَيْدٌ زَيْنُ الْعَابِدِينَ), sedangkan Kunyah boleh didahulukan atau diakhirkan."
+    },
+    {
+      "chapter_id": 8,
+      "chapter_title": "بَابُ النَّكِرَةِ وَالْمَعْرِفَةِ (Bab an-Nakirah wa al-Ma'rifah)",
+      "verse_number": 66,
+      "shadr": "ثَالِثُهَا إِشَارَةٌ كَذَا وَذِي",
+      "ajuz": "رَابِعُهَا مَوْصُولُ الِاسْمِ كَالَّذِي",
+      "translation": "Jenis ketiga dari isim ma'rifah adalah Isim Isyarah (kata tunjuk) seperti دَا (هٰذَا) dan ذِي (هٰذِهِ). Jenis keempatnya adalah Isim Maushul (kata sambung) seperti الَّذِي,",
+      "explanation": "Isim Ma'rifah ke-3 adalah Isim Isyarah (هٰذَا، هٰذِهِ، ذٰلِكَ، تِلْكَ), dan ke-4 adalah Isim Maushul (الَّذِي، الَّتِي، الَّذِينَ)."
+    },
+    {
+      "chapter_id": 8,
+      "chapter_title": "بَابُ النَّكِرَةِ وَالْمَعْرِفَةِ (Bab an-Nakirah wa al-Ma'rifah)",
+      "verse_number": 67,
+      "shadr": "خَامِسُهَا مُعَرَّفٌ بِحَرْفِ أَلْ",
+      "ajuz": "كَمَا تَقُولُ فِي مَحَلٍّ الْمَحَلْ",
+      "translation": "Jenis kelimanya adalah isim yang dima'rifahkan dengan huruf 'Al' (Alif-Lam), sebagaimana engkau mengucapkan pada kata مَحَلٌّ (tempat umum) menjadi الْمَحَلُّ (tempat itu). (Dan jenis keenamnya adalah isim yang di-idhafah-kan kepada salah satu dari lima jenis di atas).",
+      "explanation": "Melengkapi 6 jenis Isim Ma'rifah: (1) Dhamir, (2) 'Alam, (3) Isim Isyarah, (4) Isim Maushul, (5) Mu'arraf bi Al (ber-Alif Lam), dan (6) Mudhaf ila Ma'rifah (contoh: كِتَابُ زَيْدٍ)."
     }
   ],
   "irab_challenges": [
@@ -831,6 +931,36 @@
       "irab_sign": "Huruf Wawu",
       "clue": "Termasuk satu dari empat kelompok kalimat yang di-i'rab menggunakan huruf dan berkedudukan sebagai Mubtada'.",
       "full_explanation": "أَبُوكَ adalah Mubtada' yang marfu'. Karena termasuk Asma'ul Khamsah (salah satu dari 4 kelompok Mu'rab bil Huruf), tanda rafa'-nya adalah huruf Wawu."
+    },
+    {
+      "chapter_id": 8,
+      "sentence": "جَاءَ الَّذِي يَجْتَهِدُ فِي الدُّرُوسِ",
+      "target_word": "الَّذِي",
+      "word_type": "Isim Ma'rifah (Isim Maushul)",
+      "irab_state": "Rafa' (Mahal Rafa')",
+      "irab_sign": "Mabni Sukun (dalam posisi Fa'il)",
+      "clue": "Termasuk jenis keempat dari Isim Ma'rifah dan berkedudukan sebagai pelaku (Fa'il) dari fi'il جَاءَ.",
+      "full_explanation": "الَّذِي adalah Isim Maushul (termasuk Isim Ma'rifah yang mabni). Karena menempati posisi pelaku setelah جَاءَ, maka kedudukannya adalah Fi Mahalli Raf'in (bermahal rafa') sebagai Fa'il."
+    },
+    {
+      "chapter_id": 8,
+      "sentence": "قَرَأْتُ كِتَابَ الْأُسْتَاذِ فِي الْمَكْتَبَةِ",
+      "target_word": "كِتَابَ",
+      "word_type": "Isim Ma'rifah (Mudhaf ila Ma'rifah)",
+      "irab_state": "Nashab",
+      "irab_sign": "Fathah Zhahirah",
+      "clue": "Asalnya kata كِتَابٌ adalah nakirah, namun menjadi ma'rifah karena disandarkan kepada kata الْأُسْتَاذِ.",
+      "full_explanation": "كِتَابَ menjadi ma'rifah karena di-idhafah-kan kepada الْأُسْتَاذِ (yang ber-Alif Lam). Kedudukannya sebagai Maf'ul Bih sehingga ber-i'rab nashab dengan tanda Fathah."
+    },
+    {
+      "chapter_id": 8,
+      "sentence": "هٰذَا طَالِبٌ مُجْتَهِدٌ",
+      "target_word": "طَالِبٌ",
+      "word_type": "Isim Nakirah",
+      "irab_state": "Rafa'",
+      "irab_sign": "Dhammah Zhahirah",
+      "clue": "Menunjukkan makna umum (seorang siswa) dan bisa menerima masuknya Alif-Lam (الطَّالِبُ).",
+      "full_explanation": "طَالِبٌ adalah Isim Nakirah yang berkedudukan sebagai Khabar dari Mubtada' هٰذَا, sehingga hukumnya marfu' dengan tanda Dhammah."
     }
   ]
 }
